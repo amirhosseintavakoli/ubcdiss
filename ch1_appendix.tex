@@ -1,0 +1,117 @@
+\chapter{Appendices to Chapter 2}
+\label{ch:appendices}
+
+
+% chapter 1 - Appendix A
+\section{Estimating Total Factor Productivity}
+
+In this appendix, we provide details on the productivity estimation. To begin, we assume that total revenue of a firm is given by the following production function:
+
+\begin{equation}
+	y_{jt} = \beta_0 + \beta_k k_{jt} + \beta_l l_{jt} + \omega_{jt} + \eta_{jt}
+\end{equation}
+
+where $y_{jt}$ is log total revenue, $k_{jt}$ is log total capital, which we capture through the variable fixed assets, and $l_{jt}$ is log total employment. The goal of the production function estimation for our purposes is to retrieve an estimate of $\hat{\omega}_{jt} = y_{jt} - \hat{\beta}_k k_{jt} - \hat{\beta}_l l_{jt}$ which captures the productivity of firm $j$ at time $t$. To allow for different production functions across countries and industries, the estimation procedure is implemented separately for each four-digit NAICS code and country.
+
+Estimating Equation (1) by linear regression would face well-known endogeneity issues, as $\eta_{jt}$ is generally unobserved.
+
+To circumvent this issue, we follow \citet{ackerberg2015identification} and use a control function that allows us to control for unobserved productivity. To derive the control function, we assume the demand for materials is a function of both capital and labor. Modeling materials as a function of capital and labor and including labor as a state variable of the firm are the key distinctions between \citet{ackerberg2015identification} and earlier approaches developed by \citet{olley1992dynamics} and \citet{levinsohn2003estimating}, which model labor as a completely variable input that does not appear as a state variable:
+
+\[
+m_{jt} = m_t(k_{jt}, l_{jt}, \omega_{jt})
+\]
+
+Under an invertibility condition, this allows us to invert the demand function to get productivity as a function of labor, capital, and materials:
+
+\[
+\omega_{jt} = m_t^{-1}(k_{jt}, l_{jt}, m_{jt}) = h_t(k_{jt}, l_{jt}, m_{jt})
+\]
+
+The estimation procedure proceeds in two stages. In stage one, we model revenue of a firm as:
+
+\begin{equation}
+	y_{jt} = \beta_0 + \beta_k k_{jt} + \beta_l l_{jt} + h_t(k_{jt}, l_{jt}, m_{jt})
+\end{equation}
+
+Note that $k_{jt}$ and $l_{jt}$ appear both directly, as well as indirectly through $h_t$. Therefore, in the first stage, neither $\beta_k$ nor $\beta_l$ are identified. However, the function $\Phi_t$ can be estimated by approximating the nonparametric function with a polynomial in labor, capital, and materials.
+
+\[
+\Phi_t(k_{jt}, l_{jt}, m_{jt}) = \beta_0 + \beta_k k_{jt} + \beta_l l_{jt} + \omega_{jt}
+\]
+
+Additionally, we assume productivity follows an exogenous first-order Markov process:
+
+\[
+\omega_{jt} = E(\omega_{jt} | \omega_{j,t-1}) + \xi_{jt} = g(\omega_{j,t-1}) + \xi_{jt} = g(\Phi_{t-1} - \beta_0 - \beta_l l_{j,t-1} - \beta_k k_{j,t-1})
+\]
+
+Using the first-stage estimates, we can now rewrite revenue in time $t$ as:
+
+\begin{equation}
+	y_{jt} = \beta_0 + \beta_l l_{jt} + \beta_k k_{jt} + g_t(\hat{\Phi}_{t-1} - \beta_0 - \beta_l l_{j,t-1} - \beta_k k_{j,t-1}) + \xi_{jt} + \eta_{jt}
+\end{equation}
+
+To estimate this equation requires an additional moment, as $\xi_{jt}$ and $l_{jt}$ are not orthogonal. A standard option is to assume lagged employment is orthogonal to the error term $\xi_{jt} + \eta_{jt}$. This implies the parameters $\beta_l$ and $\beta_k$ can be computed by a generalized methods of moments estimator:
+
+\[
+E\left[(\xi_{jt} + \eta_{jt}) \begin{pmatrix} k_{jt} \\ l_{j,t-1} \end{pmatrix}\right] = 0
+\]
+
+which yields estimates for $\hat{\beta}_k$ and $\hat{\beta}_l$. The estimates of productivity $\omega_{jt}$ can then be retrieved as:
+
+\[
+\hat{\omega}_{jt} = y_{jt} - \hat{\beta}_k k_{jt} - \hat{\beta}_l l_{jt}
+\]
+%%%%%%%%%%%%%%
+%			 %			
+% APPENDIX A %
+% 			 %
+%%%%%%%%%%%%%%
+% el_03_09 %
+\begin{figure}[h!]
+	\caption{Expenditure Limit Schedule}	
+	\centering
+	\includegraphics{../../../SRED/output/figures/EL_figures/el_03_09.pdf}
+	\label{el_03_09}
+	\begin{flushleft}
+		\footnotesize{\textit{Notes}: This graph shows the general SRED tax credit schedule over 2001-2019 period. All CCPC firms are eligible for 35 percent refundable tax credits up to a threshold called Expenditure Limit -- the black solid line -- which is a function of lagged taxable income. If a firm's R\&D expenditure exceed the Expenditure Limit, its marginal tax credit rate drops to 20 percent and the tax credits will be nonrefundable (the general was reduced to 15 percent in 2014). $EL^{max}_{t}$ is maximum expenditure limit, $z^{top*}_{t}$ is start of phase-out threshold, and $z^{bottom*}_{t}$. is end of phase-out threshold.}
+	\end{flushleft}	
+\end{figure}
+
+% sbd_threshold %
+\begin{table}[h!]
+	\centering
+	\caption{Evolution of Small Business Deduction Threshold and SRED Tax Credit Threshold}
+	\label{sbd_threshold}
+	\begin{threeparttable}
+		\resizebox{0.85\width}{!}{
+			\begin{tabular}{c*{6}{c}}
+				\toprule
+				\input{../../../SRED/output/tables/sbd_threshold}
+			\end{tabular}
+		}
+		\begin{flushleft}
+			\footnotesize {\textit{Notes}: This table report the changes in Small Business Deduction threshold and it coincidence with the top kink and bottom kink of the tax credits schedule across the 2001-2019 period.}
+		\end{flushleft}
+	\end{threeparttable}
+\end{table}
+
+% precov %
+\begin{table}[h!]
+	\centering
+	\caption{Smoothness Assumption Test}
+	\label{precov}
+	\begin{threeparttable}
+		\resizebox{0.85\width}{!}{
+			\begin{tabular}{l*{6}{c}}
+				\toprule
+				\input{../../../SRED/output/tables/stats/precov}
+			\end{tabular}
+		}
+		\begin{flushleft}
+			\footnotesize {\textit{Notes}: This table reports the regression kink estimates corresponding to Equation \ref{equ:static_rkd}) .The running variable is lagged taxable income a year before the treatment. Baseline sample controls include firm age and lagged dependent variable (i.e. covariates at $t=-2$). Columns (1) to (4) report the pre-treatment covariates test for R\&D expenditure, and R\&D wages, employment, and average wage, respectively. Standard errors are clustered at the firm-level.}
+		\end{flushleft}
+	\end{threeparttable}
+\end{table}
+\clearpage
+\endinput

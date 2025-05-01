@@ -1,0 +1,767 @@
+\chapter{Appendices to Chapter 3}	
+
+%% Appendix A %%
+\section{\label{appendixA}Robustness Checks}
+In Appendix \ref{appendixA}, we provide results from robustness tests discussed in Sections \ref{section5} -- \ref{section7}.
+
+\subsection{Different Clustering}
+Our main firm-level results are based on clustering at the firm level and our main worker-level results are based on two-way clustering at both firm level and worker level. We also do robustness tests on the key firm-level and worker-level outcomes, where standard errors are clustered at the market level (defined at the four digit NAICS by commuting zone) for firm-level results, and are two-way clustered at the worker and market level for worker-level results. Figure A1 and Table A1 show that the results on employment and average payrolls, and worker-level earnings are similar to the main estimates. Note that the coefficient estimates on these outcomes are slightly different from our main estimates, even though we only change the way we cluster our standard errors. This is because some firms and workers have missing commuting zone information, so they are dropped from our analysis sample when we cluster the standard errors at the market level.
+
+\subsection{Using Matched Control Firms in Different Markets}
+Matching on size, sector, and province finds firms that would plausibly exhibit common trends in the absence of an M\&A activity. However, it is possible that firms can be matched within the same market (defined at the four-digit NAICS industry by commuting zone), which is potentially concerning if M\&As have impacts on local labor markets through increased concentration. If M\&As have negative effects on firms in the same market, then the impact of M\&As on firms and workers will be biased towards zero. To minimize this concern, we do a robustness check by matching firms within the same province, but across different markets, and find similar results to our main results where we allow M\&A firms to be matched with control firms within the same market. Figure A2 and Table A2 show that the effects on the key firm-level and worker-level outcomes from this approach are qualitatively similar to our main estimates.
+
+\subsection{Outcomes in Levels (Replacing Missing Observations with Zeros)}
+We show results on the key outcomes, such as employment, average payrolls, and worker-level earnings, in logs. A potential concern with this approach is that we cannot account for firms and workers exiting the sample after M\&As. This concern is especially relevant for target firms and for displaced workers from targets that might exit our sample. Although we find the the vast majority of target firms continue to operate independently and most displaced workers find a job at a different firm, we run our main analyses in levels, replacing missing observations with zeros, to account for a small share of firms and workers who exit the sample after M\&As. Figure A3 and Table A3 show that the main results are qualitatively robust to the specification where the outcomes are measured in levels.  
+
+\subsection{By One-time vs. Repeat Acquirers}
+Prior research points out that a part of the motive behind M\&As involves empire-building, which could result in losses in efficiency and profitability after the event \citep{Jensen1986}. Even though it is practically difficult to discern whether a particular acquirer has an empire-building motive in our data, we test whether the effects on firm size and average payrolls are different depending on whether an acquirer engages in multiple M\&A transactions (roughly 30 percent of our analysis sample). Specifically, we compare the outcomes of acquirers involved in a single acquisition relative to the outcomes of acquirers involved in multiple acquisitions during our sample period. Figure A4 and Table A4 show that acquirers involved in multiple M\&A transactions tend to grow a bit larger, in terms of the number of employees and average payrolls after the event, compared to acquirers involved in a single M\&A deal. While these results provide suggestive evidence consistent with the empire-building story, these differences could be also simply driven by the fact that acquirers involved in multiple deals might mechanically increase in size more. 
+
+\subsection{Using Private Firms Only}
+Prior research points out that publicly listed firms engage in M\&As more than private firms during merger waves, and that acquisitions can be efficiency improving, especially when buyers and sellers are publicly listed firms during on-the-wave mergers \citep{MaksimovicEtal2013}. While the vast majority (96 percent) of firms that go through M\&As in our matched sample are private, we repeat our analysis focusing only on private firms, since the effects of M\&As on firm-level outcomes might be different between listed firms and private firms. Figure A5 and Table A5 show that the results on firm and worker outcomes are similar to our main results where we include publicly listed companies, implying that our results are robust to just focusing on private firms in our sample.
+
+\subsection{Use Sample of Unmatched Firms and Workers}
+In our main analysis sample, roughly 20 percent of M\&A firms eligible for matching (as described in Section \ref{section5}) are not matched to their control group either because of their sector, location, or firm characteristics. Correspondingly, about 68 percent of workers in M\&A firms (eligible for matching) are not matched to their control group either because their firms were not matched or there are not enough control workers to be matched (as we impose that only one worker is matched with a treated worker). In Table A8, we show characteristics of these unmatched firms and workers. Panel A shows that unmatched firms are quite similar to our matched control firms on average in terms of total revenue, total expenses, and leverage ratio, but are much larger in terms of the number of employees, average payrolls, and markups. Panel C shows that unmatched workers have much lower earnings relative to our matched control workers on average. Note that the number of workers eligible for matching includes those at unmatched M\&A firms eligible for matching. Therefore, the match rate for workers decreases from about 60 percent (as indicated in Section \ref{section5}) to 32 percent once we include all eligible workers across all eligible firms. The match rate for our main worker sample (around 60 percent) is computed using the sample of all eligible workers among the matched sample of firms only.
+
+An external validity concern is whether our matched sample of M\&A firms and workers are representative within Canada. We argue that our matched sample of firms and workers are representative of overall M\&A activities in Canada, given that we have a good match rate among firms and workers eligible for matching. Still, we test whether our results significantly change once we incorporate these previously unmatched set of firms and workers that were eligible for matching. 
+
+Panel (a) of Figure A6 shows the results on employment, separately for targets and for acquirers involved in acquisitions, including previously unmatched M\&A firms. Here, we just add these unmatched acquirers and targets as part of the treated (M\&A) group, without matching them with possible control firms, so we still use the same set of matched control firms in this analysis. As shown in the figure, the parallel pre-trend appears to get a bit weaker once we include previously unmatched firms, but we still find qualitatively similar results on employment after M\&As. We find similar results on average payrolls in Panel (b). Panel (c) shows the results on worker-level earnings, separately for workers at targets and for workers at acquirers, including previously unmatched workers from M\&A firms. While the parallel pre-trends are not as good as those in our main results (Panel (a) of Figure 3), we still find qualitatively similar results on worker-level earnings after the event. Therefore, these results suggest that our results are not driven by a particular sample of matched M\&A firms and workers in our data. 
+
+\subsection{AKM and Match Effects}
+
+\subsubsection{AKM effects}
+To understand the role of the firm in explaining the earnings decline for target workers, we compare the observable characteristics of the targets firms and of the new firms that target workers move to after M\&As in Section \ref{section7}. In this section, we estimate firm-specific pay premiums using standard AKM models. We then characterize a firm-specific wage premium of the old employer and of the new employer for each worker who undergoes a separation following an M\&A event to understand the decline in earnings. Our implementation of the AKM model regresses log earnings observed for individual $i$ working at firm $j$ in year $t$ ($y_{ijt}$) on employer-specific fixed effects which reflect firm characteristics that result in above- or below-average earnings for all workers at firm $j$ ($\phi_{j(i,t)}$), individual fixed effects ($\omega_i$), and year effects ($\tau_t$):
+\begin{equation}
+	y_{ijt} = \phi_{j(i,t)} + \omega_i + \tau_t + u_{ijt}  \label{akm}
+\end{equation}
+
+We can then assess the role played by employers by estimating an analogue to equation (\ref{es_worker}), substituting in as the outcome variable the estimated firm fixed effects $\hat{\phi}_j$. The goal is to estimate the share of earnings losses following job transitions that can be attributed to a mover's reemployment by an employer with a different $\hat{\phi}_j$ than the employer from which the mover left. Note that we omit M\&A firms in the year of the event to avoid changes in composition affecting firm effects estimation, although including them does not affect our estimates by much.
+
+Panel (a) of Figure A7 shows firm-specific wage premiums of workers at target firms who move to other firms after the M\&A event. Relative to their matched control workers, job movers from target firms show a significant increase in their firm fixed effects after the event, implying that on average, they move to employers with higher wage premiums. Column (1) of Table A7 shows that workers who move from target firms experience 3.2 log points increase in firm-specific wage premiums after the event.
+
+This suggests that workers are actually moving to firms with higher wage premiums after M\&As. Importantly, most of these workers who leave target firms move to non-acquiring firms, meaning that this transition to larger firms with higher pays is not mechanically driven by worker reallocation toward acquirers. In practice, many factors may contribute to a firm having a higher wage premium. One common issue in this literature is that AKM effects may capture whether some firms pay more relative to others, but cannot control for other aspects of the firm. Therefore, to get into the black box of the AKM effects, we take advantage of our firm balance sheet data to characterize the types of firms that target workers transition to after M\&As (see Section \ref{section7}).
+
+We test the main assumptions underlying the estimation of the AKM specification following \cite{lachowska18}. 
+
+\subsubsection{AKM Assumption 1: Sufficient Mobility}
+The firm wage premium in the AKM model is identified by workers who move between firms. For this reason, the sample formation strategy (and the underlying mobility pattern) need to exhibit sufficient mobility to allow the firm wage premiums to be estimated.  In the average year during our sample period, roughly 18 workers per employer move to other firms. Among full-time workers, the average number of movers per employer is about 8. Across the entire sample, 77 percent of workers make at least one move to a different firm during our sample period. Therefore, the mobility rates in the sample we use to estimate the AKM model appear to be high and comparable to the mobility rate in the sample used by \cite{lachowska18}.
+
+\subsubsection{AKM Assumption 2: Exogenous Mobility}
+Since the firm wage premium in the AKM model is identified by workers who move between firms, the model requires an assumption of exogenous mobility of workers between firms. If this assumption fails, then the firm wage premium would be biased because the workers who move would be different than those who do not move. We test this using a similar test as in \cite{lachowska18} who builds off an exercise in \cite{card13}. We group firms into quartiles by their estimated firm fixed effects and study the wages of workers who move between firms. If wages of movers are determined by the quartile of the firm effects symmetrically both when moving from high to low and low to high firms, this symmetry supports the assumption that mobility is exogenous. In contrast, if movers show systematic wage gains regardless of the fixed effects of the origin firms and destination firms, then the assumption of exogenous mobility could be violated.
+
+In Figure A8, we plot the log wages of job movers for eight different quartile-to-quartile transitions. The top of the figure shows workers moving from the top (fourth) to the top quartile of firms. The wages of these workers are high and stay high. The same stable pattern can be seen for those going from the bottom (first) to the bottom quartile; their wages are low and stay relatively low. In contrast, for workers going from the fourth to the first quartile of firm fixed effects, their wages drop significantly. Symmetrically, those going from the first to the fourth quartile of firm fixed effects see a strong increase in wages. Because the wage quality of the firm drives the wage change of the moving worker, this provides support for the exogenous mobility assumption. 
+
+\subsubsection{Match Effects}
+Our results shown in Section \ref{section7} point to the idea that the decline in target workers' earnings is likely driven by these workers losing either firm-specific human capital or backloaded contracts. Following prior research that draws a connection between this mechanism and a loss in ``match effects", we estimate match effects based on \cite{lachowska18} which implements a strategy based on \cite{woodcock2015}. For each employee-employer spell, we first calculate the average of residualized log earnings ($\overline{y_{ij}}$) by removing calendar-year effects and regressing this adjusted log earnings on years of job tenure and worker-employer match indicators. We then compute within-match averages of the outcome after subtracting the contribution of job tenure. Then we estimate a model similar to the AKM model in equation (\ref{akm}), but using within-match averages as the dependent variable:
+
+\begin{equation}
+	\overline{y_{ij}} = \alpha_i + \pi_{j(i,t)} + e_{ij}  \label{match}
+\end{equation}
+where $\alpha_i$, $\pi_{j(i,t)}$, and $e_{ij}$ denote the worker fixed effects, employer fixed effects, and an error term independent of individual and firm fixed effects, respectively. 
+
+We then calculate the residuals from equation (\ref{match}) and interpret them as worker-employer match effects averaged over the years we observe a given worker-employee match:
+\begin{equation}
+	\hat{e_{ij}} =  \overline{y_{ij}} - \hat{\alpha_i} - \hat{\pi}_{j(i,t)} \label{matchresids}
+\end{equation}
+
+We proceed to take the estimated $\hat{e_{ij}}$ terms relevant for the employee in each time period and use them as the dependent variable in equation (\ref{es_worker}) to see the contribution of match effects in explaining the earnings loss of target workers who move to other firms after the event.
+
+Panel (b) of Figure A7 shows match effects of workers at target firms who move to other firms after the M\&A event. Relative to their control workers, movers from target firms experience a significant and large decrease in their match effects after the event, implying that on average, they move to employers with a lower match quality. The decrease in match effects in each post-M\&A year comes both from workers who had already left target firms and from workers who leave in each subsequent year. Column (2) of Table A7 shows that workers who move from target firms within the first two years after the event experience 9 log points decrease in match effects.
+
+The decline in match effects may imply that these workers lose the benefit of a specific employee skill set that fits better with the previous employer. Also, the decrease in match effects could simply indicate that these workers lose an employer-specific contract that yields a better work environment or amenity. Taken together, it appears that after target firms shrink through an M\&A event, workers move to larger firms with higher wage premiums and take a modest wage cut in the medium run due to worse matches with new employers. Relative to previous work (\citealt{lagaras2022}; \citealt{he21}) documenting that M\&A events create significant displacements of workers from target firms with higher wage premiums and reallocation to firms with lower wage premiums, we find that a significant share of workers’ earnings losses after M\&As stems primarily from a decline in match quality.
+\clearpage
+
+% Appendix A1 %
+\begin{figure}[h!]
+	\centering
+	\caption{Different Clustering}
+	\label{figureA1}
+	\subfloat[log(Employment)]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/firm/cluster_partial/firm_emp_cluster_partial}} \\
+	\subfloat[log(Average Payrolls)]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/firm/cluster_partial/firm_avg_payroll_cluster_partial}} \\
+	\subfloat[log(Earnings)]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/worker/cluster/worker_t4earn_cluster}} \\
+	
+	\begin{flushleft}
+		\footnotesize{\textit{Notes}: These figures display event-study estimates for the impact of M\&As on the main firm-level and worker-level outcomes. Panel (a) shows the estimates for log of employment for those involved in acquisitions. Panel (b) shows the estimates for log of average payrolls for those involved in acquisitions. Panel (c) shows the estimates for log of worker-level earnings. The dashed lines indicate 95 percent confidence intervals where the standard errors are clustered at the market-level (by 4-digit NAICS $\times$ commuting zone) for Panels (a) and (b), and at the worker and market level for Panel (c). The M\&A event is in year 0 and the coefficient estimate is normalized to be zero in year -1. }
+	\end{flushleft}
+\end{figure}
+\clearpage
+
+% Appendix A2 %
+\begin{figure}[h!]
+	\centering
+	\caption{Matched Control Firms in Different Markets}	 
+	\label{figureA2}
+	\subfloat[log(Employment)]{\label{figure:emp_diff_market}\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/firm/deal_type_j146/firm_emp_deal_type_j146}} \\
+	\subfloat[log(Average Payrolls)]{\label{figure:revenue_diff_market}\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/firm/deal_type_j146/firm_avg_payroll_deal_type_j146}} \\
+	\subfloat[log(Earnings)]{\label{figure:figA1_wage}\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/worker/diff_market/worker_t4earn_diff_market}}
+	\begin{flushleft}
+		\footnotesize{\textit{Notes}: These figures display event-study estimates for the impact of M\&As on the main firm-level and worker-level outcomes. For this analysis, we implement the same matching procedure (Section \ref{section5}), except that we restrict M\&A firms to be at different markets (defined by 4-digit NAICS $\times$ commuting zone) from matched control firms. Panel (a) shows the estimates for log of employment for those involved in acquisitions. Panel (b) shows the estimates for log of average payrolls for those involved in acquisitions. Panel (c) shows the estimates for log of  worker-level earnings. The dashed lines indicate 95 percent confidence intervals where the standard errors are clustered at the firm level for Panels (a) and (b), and at the worker and firm level for Panel (c). The M\&A event is in year 0 and the coefficient estimate is normalized to be zero in year -1.}
+	\end{flushleft}
+\end{figure}
+\clearpage
+
+% Appendix A3 %
+\begin{figure}[h!]
+	\centering
+	\caption{Outcomes in Levels (Replacing Missing with Zeros)}	 
+	\label{figureA3}
+	\subfloat[Employment]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/firm/deal_type_levels/firm_emp_deal_type_levels}} \\
+	\subfloat[Average Payrolls]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/firm/deal_type_levels/firm_avg_payroll_deal_type_levels}} \\
+	\subfloat[Worker Earnings]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/worker/acq_tar_levels/worker_t4earn_acq_tar_levels}}
+	\begin{flushleft}
+		\footnotesize{\textit{Notes}: These figures display event-study estimates for the impact of M\&As on the main firm-level and worker-level outcomes in levels, where we replace missing observations with zeros if the firms or workers exit the sample. Panel (a) shows the estimates for employment for those involved in acquisitions. Panel (b) shows the estimates for average payrolls for those involved in acquisitions. Panel (c) shows the estimates for worker-level earnings. The dashed lines indicate 95 percent confidence intervals where the standard errors are clustered at the firm level for Panels (a) and (b), and at the worker and firm level for Panel (c). The M\&A event is in year 0 and the coefficient estimate is normalized to be zero in year -1.}
+	\end{flushleft}
+\end{figure}
+\clearpage
+
+% figure A4 %
+\begin{figure}[h!]
+	\centering
+	\caption{By One-time vs. Repeat M\&As (Acquirers)}	
+	\label{figureA4}
+	\subfloat[log(Employment)]{\label{figure:emp_repeat}\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/firm/repeat_partial/firm_emp_repeat_partial}}
+	\subfloat[log(Average Payrolls)]{\label{figure:avg_payroll_repeat}\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/firm/repeat_partial/firm_avg_payroll_repeat_partial}}
+	\begin{flushleft}
+		\footnotesize{\textit{Notes}: These figures display event-study estimates for the impact of M\&As on the main firm-level outcomes, separately for acquiring firms that go through an M\&A only once throughout our sample period and for acquiring firms with multiple M\&A events. Panel (a) shows the estimates for log of employment. Panel (b) shows the estimates for log of average payrolls. The dashed lines indicate 95 percent confidence intervals where the standard errors are clustered at the firm level. The M\&A event is in year 0 and the coefficient estimate is normalized to be zero in year -1.}
+	\end{flushleft}
+\end{figure}
+\clearpage
+
+% Appendix A5 %
+\begin{figure}[h!]
+	\centering
+	\caption{Using Private Firms Only}
+	\label{figureA5}
+	\subfloat[log(Employment)]{\label{figure:emp_private}\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/firm/private_partial/firm_emp_private_partial}} \\
+	\subfloat[log(Average Payrolls)]{\label{figure:avg_payroll_private}\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/firm/private_partial/firm_avg_payroll_private_partial}} \\
+	\subfloat[log(Earnings)]{\label{figure:earnings_private}\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/worker/private/worker_t4earn_private}}
+	\begin{flushleft}
+		\footnotesize{\textit{Notes}: These figures display event-study estimates for the impact of M\&As on the main firm-level and worker-level outcomes using only private firms/workers involved in acquisitions in the matched sample. In our matched sample, 96 percent of firms are private during our sample period. Panel (a) shows the estimates for log of employment. Panel (b) shows the estimates for log of average payrolls. Panel (c) shows the estimates for log of worker-level earnings. The dashed lines indicate 95 percent confidence intervals where the standard errors are clustered at the firm level for Panels (a) and (b), and at the worker and firm level for Panel (c). The M\&A event is in year 0 and the coefficient estimate is normalized to be zero in year -1.}
+	\end{flushleft}
+\end{figure}
+\clearpage
+
+
+% Appendix A6 %
+\begin{figure}[h!]
+	\centering
+	\caption{Including Unmatched Eligible Firms and Workers}
+	\label{figureA6}
+	\subfloat[log(Employment)]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/firm/deal_type_j148/firm_emp_deal_type_j148}} \\
+	\subfloat[log(Average Payrolls)]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/firm/deal_type_j148/firm_avg_payroll_deal_type_j148}} \\
+	\subfloat[log(Earnings)]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/worker/acq_tar_j148_i41/worker_t4earn_acq_tar_j148_i41}}
+	\begin{flushleft}
+		\footnotesize{\textit{Notes}: Panel (a) and (b) display event-study estimates for the impact of M\&As on the main firm-level outcomes separately for targets and for acquirers involved in acquisitions, including the unmatched sample of M\&A firms eligible for matching. Panel (c) displays event-study estimates for the impact of M\&As on worker-level earnings for workers at targets and workers at acquirer, including the unmatched sample of eligible workers at M\&A firms. The dashed lines indicate 95 percent confidence intervals where the standard errors are clustered at the firm level for Panels (a) and (b), and at the worker and firm level for Panel (c). The M\&A event is in year 0 and the coefficient estimate is normalized to be zero in year -1.}
+	\end{flushleft}
+\end{figure}
+\clearpage
+
+% figure A7 %
+\begin{figure}[h!]
+	\centering
+	\caption{Workers Moving from Targets -- Employer FE and Match Effects (Targets)}
+	\label{figureA7}
+	\subfloat[Employer Fixed Effect]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/worker/f2c/worker_fe_7_f2c}}
+	\subfloat[Match Effect]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/worker/f2c/worker_met_7_f2c}}
+	\begin{flushleft}
+		\footnotesize{\textit{Notes}: This figure displays event-study estimates of the impact of M\&As for workers moving from target firms within the first two years after the event. Panel (a) shows the estimates for employer fixed effects. Panel (b) shows the estimates for worker-employer match effects. The dashed lines indicate 95 percent confidence intervals  where the standard errors are two-way clustered at the worker and firm level. The M\&A event is in year 0 and the coefficient is normalized to be zero in year -1.}
+	\end{flushleft}
+\end{figure}
+\clearpage
+
+% Appendix A8 %
+\begin{figure}[h!]
+	\centering
+	\caption{Exogenous Mobility Assumption}
+	\label{figureA8}
+	{\includegraphics[width=100mm]{../../../MnA_Canada/outputs/figures/akm_assumption2}}
+	\begin{flushleft}
+		\footnotesize{\textit{Notes}: This figure displays the estimates of the average log earnings of job movers during the four-year period around their transition. The estimates are classified based on the quartile of firm effects at origin firms ($t = -1$) and destination firms ($t = 0$).}
+	\end{flushleft}
+\end{figure}
+\clearpage
+
+% Appendix A9 %
+\begin{figure}[h!]
+	\centering
+	\caption{Probability of Exit}	 
+	\label{figureA9}
+	\subfloat[Firm Exit Rate]{\label{figure:firm_exit_rate}\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/firm_exit_rate}}
+	\subfloat[Worker Exit Rate]{\label{figure:worker_exit_rate}\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures//worker_exit_rate_f2c}}
+	\begin{flushleft}
+		\footnotesize{\textit{Notes}: Panel (a) displays the exit rate of firms in the matched sample, separately for target firms and their control firms. After the event, the probability of exiting the sample increases by 2.4 percentage points (SE = 0.006) for target firms (mostly those involved in mergers) relative to control firms on average. Panel (b) displays the exit rate of workers in the matched sample, separately for workers at target firms and for their control workers. After the event, the probability of exiting the sample increases by 0.6 percentage points (SE = 0.002) for target workers relative to their control workers on average.}
+	\end{flushleft}
+\end{figure}
+\clearpage
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%		APPENDIX A - TABLES	  %
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% table A1 %
+\begin{table}[h!]
+	\centering
+	\caption{Different Clustering}
+	\label{tableA1}
+	\begin{threeparttable}[c]
+			\begin{tabular}{l*{6}{c}}
+				\toprule
+				\input{../../../MnA_Canada/outputs/tables/appdx_cluster_partial}
+			\end{tabular}
+		\begin{flushleft}
+			\footnotesize {\textit{Notes}: This table reports the difference-in-differences estimates for the impacts of M\&As on the main firm-level and worker-level outcomes. The outcome variables in Columns (1) to (3) are log of employment, log of average payrolls, and log of worker-level earnings. Columns (1) and (2) show the results for firms involved in acquisitions. The standard errors of the firm-level estimates are clustered at the market level (defined by 4-digit NAICS $\times$ commuting zone). The standard errors of the worker-level estimates are two-way clustered at the worker and market level. Note that the coefficient estimates also changed slightly from clustering at the market-level because the information on commuting zone is missing for a small share of firms and workers, resulting in a slightly different sample compared to our main analysis sample.}
+		\end{flushleft}
+	\end{threeparttable}
+\end{table}
+\clearpage
+
+% table A2 %
+\begin{table}[h!]
+	\centering
+	\caption{Matched Control Firms in Different Markets}
+	\label{tableA2}
+	\begin{threeparttable}[c]
+			\begin{tabular}{l*{6}{c}}
+				\toprule
+				\input{../../../MnA_Canada/outputs/tables/appdx_deal_type_j146}
+			\end{tabular}
+		\begin{flushleft}
+			\footnotesize {\textit{Notes}: This table reports the difference-in-differences estimates for the impacts of M\&As on the main firm-level and worker-level outcomes. For this analysis, we implement the same matching procedure (Section \ref{section5}), except that we restrict M\&A firms to be at different markets (defined by 4-digit NAICS $\times$ commuting zone) from matched control firms. The outcome variables in Columns (1) to (3) are log of employment, log of average payrolls, and log of worker-level earnings. Columns (1) and (2) show the results for firms involved in acquisitions. The standard errors of firm-level estimates are clustered at the firm level. The standard errors of worker-level estimates are two-way clustered at the worker and firm level.}
+		\end{flushleft}
+	\end{threeparttable}
+\end{table}
+\clearpage
+
+% table A3 %
+\begin{table}[h!]
+	\centering
+	\caption{Outcomes in Levels (Replacing Missing with Zeros)}
+	\label{tableA3}
+	\begin{threeparttable}[c]
+			\begin{tabular}{l*{6}{c}}
+				\toprule
+				\input{../../../MnA_Canada/outputs/tables/appdx_deal_type_levels}
+			\end{tabular}		
+		\begin{flushleft}
+			\footnotesize {\textit{Notes}: This table reports the difference-in-differences estimates for the impacts of M\&As on the firm-level and worker-level outcomes in levels, where we replace missing observations with zeros if the firms or the workers exit the sample. The outcome variables in Columns (1) to (3) are log of employment, log of average payrolls, and log of worker-level earnings. Columns (1) and (2) show the results for firms involved in acquisitions. The standard errors of firm-level estimates are clustered at the firm level. The standard errors of worker-level estimates are two-way clustered at the worker and firm level.}
+		\end{flushleft}
+	\end{threeparttable}
+\end{table}
+\clearpage
+
+% table A4 %
+\begin{table}[h!]
+	\centering
+	\caption{By One-time vs. Repeat M\&A (Acquirer)}
+	\label{tableA4}
+	\begin{threeparttable}[c]
+			\begin{tabular}{l*{6}{c}}
+				\toprule
+				\input{../../../MnA_Canada/outputs/tables/firm_repeat_partial}
+			\end{tabular}
+
+		\begin{flushleft}
+			\footnotesize {\textit{Notes}: This table reports the difference-in-differences estimates of the impact of M\&As on the main firm-level outcomes for acquiring firms with only one M\&A event during our sample period. The triple interaction term captures the triple-difference estimates for acquiring firms with repeated M\&A events. Column (1) displays the estimates for log of employment. Column (2) displays the estimates for log of average payrolls. The standard errors are clustered at the firm level.}
+		\end{flushleft}
+	\end{threeparttable}
+\end{table}
+\clearpage
+
+% table A5 %
+\begin{table}[h!]
+	\centering
+	\caption{Using Private Firms Only}
+	\label{tableA5}
+	\begin{threeparttable}[c]
+			\begin{tabular}{l*{6}{c}}
+				\toprule
+				\input{../../../MnA_Canada/outputs/tables/appdx_private_partial}
+			\end{tabular}
+
+		\begin{flushleft}
+			\footnotesize {\textit{Notes}: This table reports the difference-in-differences estimates for the impacts of M\&As on the main firm-level and worker-level outcomes using only private firms/workers in the matched sample. In our matched sample, 96 percent of firms are private during our sample period. The outcome variables in Columns (1) to (3) are log of employment, log of average payrolls, and log of worker-level earnings. Columns (1) and (2) show the results for firms involved in acquisitions. The standard errors of firm-level estimates are clustered at the firm level. The standard errors of worker-level estimates are two-way clustered at the worker and firm level.}
+		\end{flushleft}
+	\end{threeparttable}
+\end{table}
+\clearpage
+
+% table A6 %
+\begin{table}[h!]
+	\centering
+	\caption{Including Unmatched Eligible Firms and Workers}
+	\label{tableA6}
+	\begin{threeparttable}[c]
+			\begin{tabular}{l*{6}{c}}
+				\toprule
+				\input{../../../MnA_Canada/outputs/tables/appdx_deal_type_j148}
+			\end{tabular}
+		\begin{flushleft}
+			\footnotesize{\textit{Notes}: Columns (1) and (2) report the difference-in-differences estimates for the impacts of M\&As on the main firm-level outcomes separately for targets and for acquirers involved in acquisitions, including the unmatched sample M\&A firms eligible for matching. Column (3) reports the difference-in-differences estimates for the impact of M\&As on worker-level earnings, including the unmatched sample of eligible workers at M\&A firms. The standard errors of firm-level estimates are clustered at the firm level. The standard errors of worker-level estimates are two-way clustered at the worker and firm level.}
+		\end{flushleft}
+	\end{threeparttable}
+\end{table}
+\clearpage
+
+% table A7 %
+\begin{table}[h!]
+	\centering
+	\caption{Changes in Firm Effects and Worker-Employer Match Effects (Targets)}
+	\label{tableA7}
+	\begin{threeparttable}[c]
+			\begin{tabular}{l*{6}{c}}
+				\toprule
+				\input{../../../MnA_Canada/outputs/tables/me_f2c}
+			\end{tabular}
+		\begin{flushleft}
+			\footnotesize {\textit{Notes}: This table reports the difference-in-differences estimates for the impacts of M\&As for workers moving from target firms within the first two years after the event. Column (1) displays the estimates for the employer fixed effects. Column (2) displays the estimates for worker-employer match effects. The standard errors are two-way clustered at the worker and firm level.}
+		\end{flushleft}
+	\end{threeparttable}
+\end{table}
+\clearpage
+
+% table A8 %
+\begin{table}[h!]
+	\centering
+	\caption{Mean Log Wage Before and After Employer Change by Quartile of Mean Coworkers’ Wages at Origin and Destination Firms}
+	\label{tableA8}
+	\begin{threeparttable}[c]
+		\resizebox{0.8\width}{!}{
+			\begin{tabular}{c*{10}{c}}
+				\toprule
+				\input{../../../MnA_Canada/outputs/tables/akm_assumption_2}
+			\end{tabular}
+		}
+		\begin{flushleft}
+			\footnotesize {\textit{Notes}: This table reports the average of log of earnings for workers who move and are observed for at least two years prior to a job transition, and for two years after. We define quartiles based on the average earnings of coworkers at the origin firm in the year prior to transition, and at the destination firm in the year after. The adjusted earnings change is estimated as the average change for each origin-destination group, minus the average change for switchers from the same origin quartile who remain in the same quartile.}
+		\end{flushleft}
+	\end{threeparttable}
+\end{table}
+\clearpage
+
+% table A9 %
+\begin{table}[h!]
+	\centering
+	\caption{Descriptive Statistics on Unmatched Eligible Firms and Workers}
+	\label{tableA9}
+	\begin{threeparttable}
+		\resizebox{.8\width}{!}{
+			\begin{tabular}{l*{6}{c}}
+				\toprule
+				\input{../../../MnA_Canada/outputs/tables/stats_unmatched}
+			\end{tabular}
+		}
+		
+		\begin{flushleft}
+			\footnotesize {\textit{Notes}: This table reports descriptive statistics on the the unmatched sample of M\&A firms and workers eligible for matching, measured one year prior to the event. Panel A reports firm characteristics such as total revenue, total expenses, number of employees, average payrolls, leverage ratio, and markups. Panel B reports the distribution of firms in the matched sample across 2-digit NAICS sectors. Panel C reports worker characteristics such as total annual earnings, age, and gender. Panel D reports the distribution of workers in the matched sample across 2-digit NAICS sectors. Other sectors include (1) Agriculture, forestry, and fishing, (2) Mining, quarrying, and oil and gas extraction, (3) Utilities, (4) Real estate and rental and leasing, (5) Arts, entertainment and recreation, (6) Accommodation and food services, (7) Other services, and (8) Public administration.}
+		\end{flushleft}
+	\end{threeparttable}
+\end{table}
+\clearpage
+
+% table A10 %
+\begin{sidewaystable}[h!]
+	\centering
+	\caption{Additional Descriptive Statistics on Workers at Targets}
+	\label{tableA10}
+	\begin{threeparttable}
+			\begin{tabular}{l*{6}{c}}
+				\toprule
+				\input{../../../MnA_Canada/outputs/tables/stats_moving_f2c}
+			\end{tabular}	
+		\begin{flushleft}
+			\footnotesize {\textit{Notes}: This table reports descriptive statistics on the matched sample of workers at target firms, measured one year prior to the event. Columns (1) and (2) report these statistics, respectively, for workers moving from target firms within the first two years after the event and for workers who stay at target firms throughout the entire post-event period. Column (3) reports these statistics for workers moving voluntarily from target firms and column (4) reports these statistics for workers displaced from targets. Column (5) reports these statistics for workers who move to acquiring firms after the M\&A event and column (6) reports the statistics for workers who move to other firms after the M\&A event. }
+		\end{flushleft}
+	\end{threeparttable}
+\end{sidewaystable}
+\clearpage
+
+%% Appendix B %%
+\section{\label{appendixB}Additional Heterogeneity Results}
+In Appendix \ref{appendixB}, we provide results from heterogeneity analyses in addition to those discussed in Sections \ref{section5} -- \ref{section7}. Here, for worker-level analyses, we focus on target workers to see whether alternative mechanisms can explain the decline in their earnings after M\&As. For most of the heterogeneity results, we separately look at stayers at targets and job movers from targets to get a better sense where the effects are concentrated.
+
+\subsection{By Local vs. National M\&As}
+While checking common pre-trends is reassuring for a causal interpretation when implementing a difference-in-differences design, contemporaneous shocks that occur with M\&A events could still bias our results. For example, there could be a negative demand shock that affects a commuting zone and causes both a decline in employment and wages and an increase in M\&A activities as firms get purchased before they shut down. In this case, M\&A activities are correlated with shocks that decrease labor demand. We can also have the opposite scenario.
+
+We address this concern by also looking at M\&As that are less likely to have been triggered by local economic conditions of the firm. Specifically, we consider the impact of national M\&As that occur among domestic firms with multiple establishments across different commuting zones. The intuition is that these changes in ownership are less likely to be driven by the local economic conditions of the firms or workers. Figure B1 and Table B1 show that the effect of local M\&As on earnings of target workers is economically indistinguishable from the effect of national M\&As on the same outcome. Therefore, the decline in earnings of workers at target firms is unlikely driven by local economic conditions of firms where M\&A activities occur.
+
+\subsection{By Acquisition vs. Merger}
+In our analysis sample, roughly 80 percent of M\&A events are acquisitions (75 percent among the entire M\&A events). In other words, the vast majority of M\&A events in Canada (and in North America) involves an acquirer purchasing a part of a target's businesses. As discussed in Sections \ref{section3} and \ref{section4}, it is possible that a wage decline is larger (or smaller) in the case of a merger, where there is a complete transfer of ownership. We explore whether impacts on worker earnings are larger in the case of a merger, compared to a acquisition. We examine these impacts separately for stayers and job movers, so that we can see in which group the effects are concentrated. In Figure B2 and Table B2, we find that decreases in workers' earnings in target firms in the case of mergers were not larger than decreases in workers' earnings in the case of acquisitions, suggesting that our results are not driven by the fact the majority of our M\&A events involves acquisitions. In other words, both mergers and acquisitions create job separations of workers from target firms, resulting in a wage loss that we observe in the data.
+
+\subsection{By Within vs. Across Labor Markets}
+We explore whether impacts on worker earnings are larger in markets where merging firms are located in the same labor market (defined at the four-digit industry by commuting zone level), following \cite{prager21}. Once again, we look at these impacts separately for stayers and job movers, so that we can see where the effects are concentrated. In Figure B3 and Table B3, we find that decreases in workers' earnings in target firms where M\&As occur within the same market were not larger than decreases in workers' earnings where M\&As occur across different markets, suggesting a limited role for the change in concentration in explaining the change in worker earnings after M\&As.
+
+\subsection{Distribution of HHI Across Markets}
+Before we assess the heterogeneity based on the initial level of concentration (measured in Herfindahl-Hirschman Index) in labor markets, we examine the distribution of labor market concentration across different markets (defined at the four-digit industry by commuting zone level) in our data. Panel (a) in Figure B4 shows that the distribution of HHI across the entire labor market is a bit skewed towards the left, with some spikes around the middle and at the very right tail. Column (1) in Table B4 shows that the average and median HHI are 0.38 and 0.28 across the entire labor market in Canada during our sample, with roughly 12 percent of labor markets have a single employer in each market. Focusing on labor markets in the entire sample with any M\&A event during our sample period, however, the distribution becomes a lot more left-skewed, with only 3 percent of labor markets having a single firm, as shown in panel (b) of Figure B3. Column (2) of Table B4 shows that the average and median HHI are 0.264 and 0.175. These statistics become even smaller (to 0.138 and 0.069, respectively, as shown in Column (3) of Table B4) when we zoom in on labor markets with any M\&A event in our matched analysis sample, with less than one percent of labor markets having a single employer. Therefore, while the labor markets in the entire sample are reasonably concentrated, the markets in our analysis sample are not very concentrated on average to begin with, which can explain why M\&A events in our analysis sample have little impacts on concentration in our setting. 
+
+\subsection{By Initial Level of Concentration}
+Our findings on the decreases in employment and worker-level earnings in target firms can be potentially rationalized by an increase in monopsony power of firms through increased concentration. \citet{prager21} and \citet{Arnold2021} study this channel in the U.S. context and find that M\&A events that generate large shifts in concentration result in market-level declines in earnings. While this channel may still be a factor for a subset of the M\&A events we study in Canada, we rule it out as being the only factor determining  wage losses. 
+
+In particular, we find that 99 percent of M\&A events have a zero predicted change in local labor-market concentration, and even among the remaining 1 percent, the predicted change is not large enough to generate any meaningful variation. This is consistent with the description on the distribution of HHI in our analysis sample in the previous subsection. In contrast, \citet{prager21} and \citet{Arnold2021} isolate M\&A events with statistically significant increases in concentration.\footnote{In particular, when conducting market-level analyses, \citet{Arnold2021} focuses on the top 5 percent of the U.S. labor markets that experience a sufficiently large predicted change in concentration after M\&As, implying that the remaining 95 percent do not experience any meaningful (predicted) change in concentration.}
+
+To examine this in more detail, in Figure B5 and Table B5, we turn to a metric that antitrust authorities consider: the initial concentration level. To study this channel, we split the analysis sample by quintiles in the HHI measured one year before the event. In both the high-concentration markets (fifth quintile) and the low-concentration markets (first quintile), we find similar levels of declines in earnings of either stayers at or job movers from target firms.\footnote{Given that the change in concentration after M\&As was close to zero for about 99 percent of labor markets in our sample, cutting our analysis sample based on the predicted change in HHI after M\&As, as in \citet{Arnold2021}, is not meaningful in our setting due to the lack of variation in the predicted change in HHI.} This is not surprising given most of these events do not actually increase concentration in the local labor market. 
+
+Taken together, these results, along with the results from Section B3, suggest that increased monopsony power due to changes in local labor-market concentration or outside options is unlikely to be the primary driver of declines in worker earnings in our setting.\footnote{Even if the results are not driven by changes in concentration, changes in bargaining power of workers may be independent of concentration changes. For example, \cite{he21} finds that M\&A events in Denmark result in high-wage managers being replaced in target firms. Such a change in management may result in shifts in bargaining power of workers at target firms. However, a change in bargaining power through a change in management is only relevant for incumbent or new workers at target firms, and thus is unlikely to explain the decline in earnings of workers leaving target firms.}
+
+\subsection{By Initial Level of (flows-adjusted) Concentration}
+In the previous subsection, we show our estimates on worker earnings, separately for markets with low level (below the first quintile) of HHI and for markets with high level (above the last quintile) of HHI measured one year before the event. A standard Herfindahl-Hirschmann Index (HHI) takes as given the definition of the market and then computes
+
+\begin{equation}
+	HHI=\sum_j s_j^2,
+\end{equation}
+
+\noindent as the measure of concentration. We describe a flows-adjusted concentration measure that takes into account transitions across markets, following \citet{Arnold2021}. To begin, let market $m$ be defined by the interaction between 4-digit NAICS and commuting zone. The flows-adjusted concentrated measure (denoted $C$) requires computing transition rates across markets. While, in theory, transition rates across markets may change, we instead choose to pool the entire sample in order to retrieve a consistent and more precise measure of the rate of transitions across markets. The share of firm $j$ in market $m$ is given by:
+
+\begin{equation}
+	\tilde{s}_{jm} = \frac{l_{jm}}{\sum_{k} \alpha_{m \rightarrow k} L_{k}}  \label{mshare}
+\end{equation}
+where
+\begin{equation}
+	\alpha_{m \rightarrow k}= \frac{P(k|m)}{P(m|m)} \frac{L_m}{L_k}\label{alpha_definition2}
+\end{equation}
+
+where $P(k|m)$ is the probability an individual from market $m$ transitions to market $k$ conditional on experiencing a transition. The intuition behind this formulation is that jobs in other markets likely provide viable options for workers. \citet{Arnold2021} shows that one can use a discrete choice model and empirical flows across markets $(i.e., \ \alpha_{k \rightarrow m}$) to measure the value a worker from a given market places on another market.
+
+Intuitively, if we observe a large number of flows from market $m$ to $k$, then $k$ likely serves as a viable outside option. Additionally, we need to take into account the relative sizes of the markets. For example, if $k$ is a relatively small market, but we still observe high rates of flows to this market, it must provide a particularly good option for the workers. This is why the relative size between $m$ and $k$ is taken into account when determining the value individuals from $m$ place in receiving a job in market $k$. The concentration in market $m$ is given by:
+
+\begin{equation}
+	\tilde{C}=\sum_j \tilde{s}_{jm}^2
+\end{equation}
+
+One key difference in this formulation relative to \citet{Arnold2021} is that transitions across both industries and locations are taken into account. In \citet{Arnold2021}, the market shares depend only on employment in other industries within the same commuting zone. In this more general version, the market share depends on employment in other commuting zones as well.
+
+Second, the relative size term in $\alpha_{m \rightarrow k}$ (i.e. $\mathbb{E}[\frac{L_{k}}{L_m}]$) is now the expected relative size of industries across commuting zones. To understand this factor, imagine there are two equally sized industries that use similar workers but are generally located in different areas. For example, imagine plastic manufacturing and rubber manufacturing plants hire similar workers, but plastic manufacturing primarily takes place in Texas while rubber manufacturing primarily takes place in Ohio. In this case, the aggregate relative size of the industries will be quite different than the expected relative size within a commuting zone given the two industries primarily operate in different commuting zones. Therefore, a low volume of flows between the two industries does not necessarily reflect low substitutability, but rather they are generally located in different areas.
+
+The flows-adjusted local labor market concentration measure, $C_{mc}$, is defined as:
+\begin{equation}
+	C_{mc}=\sum_{j \in c} (\tilde{s}_{jmc})^2 \label{ghhi}
+\end{equation}
+
+Figure B6 and Table B6 show the effects of M\&As on earnings of workers at target firms, separately for markets with high (flow-adjusted) HHI and for markets with low (flow-adjusted) HHI. Similar to our main results based on the regular HHI, these results show that the decline in worker earnings is not larger for high-HHI markets.
+
+\subsection{Results on Revenue, Markups, and Realized Capital Gains}
+To get a better sense of why acquirers' and targets' profitability decreases after M\&As (discussed in Section \ref{section7}), we next examine what happens to their revenue, markups, and cash-out responses. Panel (a) of Figure B7 shows the results on total revenue, separately for targets and for acquirers involved in acquisitions. Both targets' and acquirers' sales were in a parallel trend with those of their matched control firms prior to the event. We find that while acquirers' revenue increases significantly after the event, targets' revenue declines after the event. Even though acquirers' sales increase after M\&As, their profit margins can decrease if the costs of acquisitions outweigh the benefits in the short to medium run. Furthermore, while the decline in targets' revenue is mechanical in the case of acquisitions, the decrease in profitability happens if they sold a profitable part of their businesses to acquirers.  Panel (d) shows the aggregate outcomes (targets and acquirers pooled) separately for those involved in acquisitions and for those involved in mergers. In both cases, revenue significantly decreases after the event in the aggregate. 
+
+Panel (b) of Figure B7 shows the results on markups, separately for targets and for acquirers involved in acquisitions. Both targets' and acquirers' markups were in a parallel trend with those of their matched control firms prior to the event, and remained relatively unchanged after the event. Panel (e) shows the aggregate outcomes (targets and acquirers pooled) separately for those involved in acquisitions and for those involved in mergers. In the case of acquisitions, markups do not change much after the event. In the case of mergers, markups decrease after the event in the aggregate. These results, in conjunction with the results on profitability, provide more direct evidence that firms' product market power did not increase after the event at least in the short to medium run. 
+
+Panel (c) of Figure B7 shows the results on realized capital gains, separately for targets and for acquirers involved in acquisitions. We find that while acquirers' realized capital gains decreased slightly after the event, targets' realized capital gains increase significantly after the event. The increase in realized capital gains at targets is driven by their initial investors selling a part of their shares (``cashing out") to those in acquiring firms, while the slight decrease in realized capital gains at acquiring firms indicate that their investors were net buyers of shares after the event. Panel (f) shows the aggregate outcomes (targets and acquirers pooled) separately for those involved in acquisitions and for those involved in mergers. In both cases, we see increases in realized capital gains. These results imply that even though targets' profitability did not improve after the event, initial investors still benefitted from the transactions by selling a part of their shares to acquirers. 
+
+To interpret the magnitude of these results, Table B7 presents the difference-in-differences estimates on these outcomes. Columns (1) and (2) show that targets' revenue decreases by 54.5 log points, while acquirers' revenue increases by 26.9 log points on average. Columns (3) and (4) show that in the aggregate, revenue decreases by 30.7 log points in the case of acquisitions, while it decreases by 10.3 log points in the case of mergers. Columns (1) and (2) show that acquirers' and targets' markups do not change much after the event on average. Columns (3) and (4) show that in the aggregate, markups do not change in the case of acquisitions, while they decrease by 4.2 log points in the case of mergers. Columns (1) and (2) show that targets' realized capital gains increase by 27,558 CAD, while acquirers' realized capital gains decrease by 13,071 CAD on average. Columns (3) and (4) show that in the aggregate, realized capital gains increase by 21,646 CAD in the case of acquisitions, while they increase by 28,002 CAD in the case of mergers. Overall, the decrease in profitability, without much change in markups, suggests that neither targets nor acquirers experienced an increase in market power after M\&As at least in the short to medium run (\citealt{de2020rise}).  
+
+\subsection{By Tradable vs. Non-Tradable Sectors}
+There are several results that suggest product market power is not the main driver of the observed labor-market impacts. First, we find that profitability decreased for both target and acquiring firms. If product market power increased on average after M\&A events, we would expect to see a rise in profits, not a decline (\citealt{de2020rise}). Additionally, we estimate markups and do not find any statistically significant impacts of M\&A events on markups for either target or acquiring firms.
+
+To explore this channel further, we also conduct our analysis separately by tradable and non-tradable goods sectors. The intuition is that an M\&A would have a larger impact on a firm's market power if the firm does not face competition outside its geographical (i.e., international) markets. We define firms as active in tradable good sectors if they fall under Agriculture, Forestry, Fishing, Mining, Quarrying, and Oil and Gas Extraction, and Manufacturing. Firms active in other sectors (i.e., Construction, Retail, Real Estate, Services, etc) are defined as falling under non-tradable sectors \citep{berger19,delgado14}. Figure B8 and Table B8 show that the declines in worker earnings at target firms are not larger for non-tradable sectors. Therefore, this finding, along with the results on decreased profit margins without much change in markups, suggests that an increase in product market concentration seems to be unlikely the key driver behind the decline in target workers' earnings.
+
+\subsection{By Within vs. Between Industry M\&As}
+In the previous subsection, we show that the decline in earnings of workers at target firms is similar between M\&As that happen in tradable sectors and those that happen in non-tradable sectors, suggesting a limited role for the change in product market power in explaining the change in worker earnings. To further support this conclusion, we also conduct our analysis separately by within-industry M\&As and between-industry M\&As. The intuition is that an M\&A would have a larger impact on firms' market power if the acquirer buys another firm within the same industry (i.e., horizontal mergers). We divide our sample of all M\&A firms based on the industries of the parties involved in a transaction. An M\&A is within-industry if the industries (4-digit NAICS) of both parties are identical and it is between-industry (i.e., vertical mergers) if the industries are different. For firms with one transaction, we define a firm as ``within'' if it participated in a within-industry M\&A and as ``between'' if it participated in a between-industry M\&A. For firms with multiple M\&A deals, we consider the majority of transactions to determine the within- and between-indicator. Figure B9 and Table B9 show that the decline in worker earnings is larger for those involved in within-industry M\&As. These results imply that a rise in product market power is unlikely the main driver behind the results on worker earnings. 
+
+
+\subsection{By Worker Age}
+We additionally explore whether the decline in earnings of workers at target firms is different based on workers' age. Prior studies have found differential impacts of firm-level shocks on worker earnings depending on their age (\citealt{kline18}; \citealt{SaezEtal2019}). As shown in Section \ref{section6}, the decline in workers' earnings at target firms is entirely driven by those who move to other firms after the M\&A event. Therefore, we focus on job movers from target firms, and estimate what happens to their earnings, separately across different age groups. Figure B10 and Table B10 show that while we observe declines in earnings across all age groups for workers moving from target firms, the decline in earnings is largest among movers who are at least 50 years old before the event. Taken together, these results imply that there exists a substantial degree of heterogeneity across age groups for changes in worker earnings after the M\&A event. These results are consistent with our main results based on worker tenure in Section \ref{section7}.
+
+\clearpage
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%		APPENDIX B - FIGURES	  %
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% Appendix B1 %
+\begin{figure}[h!]
+	\centering
+	\caption{Worker-level Earnings By National M\&As vs. Local M\&As (Targets)}		
+	\label{figureB1}
+	\subfloat[Stayers]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/worker/national_cz_ind_stay/worker_t4earn_national_cz_ind_stay_tar}}	\subfloat[Movers]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/worker/national_f2c/worker_t4earn_national_f2c_tar}}
+	\begin{flushleft}
+		\footnotesize{\textit{Notes}: These figures display event-study estimates for the impact of M\&As on log of total earnings for workers at target firms, separately for those involved in national M\&A deals and for those involved in local M\&A deals. Panel (a) displays the estimates for stayers and panel (b) displays the estimates for workers moving from target firms within the first two years after the event. The dashed lines indicate 95 percent confidence intervals where the standard errors are two-way clustered at the worker-firm level. The M\&A event is in year 0 and the coefficient estimate is normalized to be zero in year -1.}
+	\end{flushleft}
+\end{figure}
+\clearpage
+
+% figure B2 %
+\begin{figure}[h!]
+	\centering
+	\caption{Worker-level Earnings By Acquisition vs. Merger (Targets)}	
+	\label{figureB2}
+	\subfloat[Stayers]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/worker/deal_type_stay/worker_t4earn_deal_type_stay_tar}}		\subfloat[Movers]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/worker/deal_type_f2c/worker_t4earn_deal_type_f2c_tar}}
+	\begin{flushleft}
+		\footnotesize{\textit{Notes}: These figures display event-study estimates for the impact of M\&As on log of total earnings for workers at target firms, separately for those involved in acquisitions and for those involved in mergers. Panel (a) displays the estimates for stayers and panel (b) displays the estimates for workers moving from target firms within the first two years after the event. The dashed lines indicate 95 percent confidence intervals where the standard errors are two-way clustered at the worker-firm level. The M\&A event is in year 0 and the coefficient estimate is normalized to be zero in year -1.}
+	\end{flushleft}
+\end{figure}
+\clearpage
+
+% figure B3 %
+\begin{figure}[h!]
+	\centering
+	\caption{Worker-level Earnings By Within Market M\&As vs. Across Market M\&As (Targets)}	
+	\label{figureB3}
+	\subfloat[Stayers]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/worker/market_cz_ind_stay/worker_t4earn_market_cz_ind_stay_tar}}		\subfloat[Movers]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/worker/market_f2c/worker_t4earn_market_f2c_tar}}
+	\begin{flushleft}
+		\footnotesize{\textit{Notes}: These figures display event-study estimates for the impact of M\&As on log of total earnings for workers at target firms, separately for M\&As that happen within the same labor market and for M\&As that happen across different labor markets. Panel (a) displays the estimates for stayers and panel (b) displays the estimates for workers moving from target firms within the first two years after the event. The dashed lines indicate 95 percent confidence intervals where the standard errors are two-way clustered at the worker-firm level. The M\&A event is in year 0 and the coefficient estimate is normalized to be zero in year -1.}
+	\end{flushleft}
+\end{figure}
+\clearpage
+
+% figure B4 %
+\begin{figure}[h!]
+	\centering
+	\caption{Distribution of HHI across markets}	
+	\label{figureB4}
+	\subfloat[All Markets]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/hhi_dist_all_markets}}	\\
+	\subfloat[Treated Markets]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/hhi_dist_treated_markets}} \\
+	\subfloat[Matched Markets]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/hhi_dist_matched_markets}}
+	\begin{flushleft}
+		\footnotesize{\textit{Notes}: These figures display the distribution of concentration (measured by HHI) across labor markets. Panel (a) displays the distribution across all labor markets in the entire sample. Panel (b) displays the distribution across labor markets with at least one M\&A deal in the entire sample during our sample period. Panel (c) displays the distribution across labor markets with at least one M\&A deal in our matched sample (used for the main analyses).}
+	\end{flushleft}
+\end{figure}
+\clearpage
+
+% figure B5 %
+\begin{figure}[h!]
+	\centering
+	\caption{Worker-level Earnings By Initial Level of HHI (Targets)}	
+	\label{figureB5}
+	\subfloat[Stayers]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/worker/emp_5_stay/worker_t4earn_emp_5_stay_tar}}		\subfloat[Movers]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/worker/emp_5_ind_f2c/worker_t4earn_emp_5_ind_f2c_tar}}
+	\begin{flushleft}
+		\footnotesize{\textit{Notes}: These figures display event-study estimates for the impact of M\&As on log of total earnings for workers at target firms, separately for those in markets with low initial level of concentration (first quintile) and for those in markets with high initial level of concentration (fifth quintile). Panel (a) displays the estimates for stayers and panel (b) displays the estimates for workers moving from target firms within the first two years after the event. The dashed lines indicate 95 percent confidence intervals where the standard errors are two-way clustered at the worker-firm level. The M\&A event is in year 0 and the coefficient estimate is normalized to be zero in year -1.}
+	\end{flushleft}
+\end{figure}
+\clearpage
+
+% Appendix B6 %
+\begin{figure}[h!]
+	\centering
+	\caption{Worker-level Earnings By Initial Level of Flows-adjusted HHI (Targets)}		
+	\label{figureB6}
+	\subfloat[Stayers]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/worker/ghhi_5_cz_ind_stay/worker_t4earn_ghhi_5_cz_ind_stay_tar}}		\subfloat[Movers]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/worker/ghhi_5_ind_f2c/worker_t4earn_ghhi_5_ind_f2c_tar}}
+	\begin{flushleft}
+		\footnotesize{\textit{Notes}: These figures display event-study estimates for the impact of M\&As on log of total earnings for workers at target firms, separately for those in markets with low initial level of concentration (first quintile) and for those in markets with high initial level of concentration (fifth quintile). Panel (a) displays the estimates for stayers and panel (b) displays the estimates for workers moving from target firms within the first two years after the event. The dashed lines indicate 95 percent confidence intervals where the standard errors are two-way clustered at the worker-firm level. The M\&A event is in year 0 and the coefficient estimate is normalized to be zero in year -1.}
+	\end{flushleft}
+\end{figure}
+\clearpage
+
+
+% figure B7 %
+\begin{sidewaysfigure}[h!]
+	\centering
+	\caption{Difference-in-differences Estimates on Firms' Sales, Markups, and Payouts}	
+	\label{figureB7}
+	\subfloat[log(Revenue)]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/firm/deal_type_j144/firm_revenue_deal_type_j144}}
+	\subfloat[log(Markups)]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/firm/deal_type_j144/firm_markup_deal_type_j144}}
+	\subfloat[Realized Capital Gains]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/firm/deal_type_cap_gain/firm_g_deal_type_cap_gain}} \\
+	\subfloat[log(Revenue)]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/firm/default_deal_type_j144/firm_revenue_default_deal_type_j144}}
+	\subfloat[Markups]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/firm/default_deal_type_j144/firm_markup_default_deal_type_j144}}
+	\subfloat[Realized Capital Gains]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/firm/default_deal_type_cap_gain/firm_g_default_deal_type_cap_gain}} \\
+	\begin{flushleft}
+		\footnotesize{\textit{Notes}: Panels (a) -- (c) display event-study estimates for the impact of M\&As on other firm-level outcomes for firms involved in acquisitions, separately for acquiring firms (navy line) and for target firms (orange line). Panel (a) shows the estimates for log of total revenue. Panel (b) shows the estimates for log of markups. Panel (c) shows the estimates for owners' realized capital gains aggregated at the firm level. Panels (d) -- (f) display event-study estimates for the impact of M\&As on the aggregate firm-level (targets and acquirers pooled) outcomes, separately for those involved in acquisitions (red line) and for those involved in mergers (black line). Panel (d) shows the estimates for log of total revenue. Panel (e) shows the estimates for log of markups. Panel (f) shows the estimates for owners' realized capital gains aggregated at the firm level. The dashed lines indicate 95 percent confidence intervals where the standard errors are clustered at the firm level. The M\&A event is in year 0 and the coefficient is normalized to be zero in year -1.}	
+	\end{flushleft}
+\end{sidewaysfigure}
+\clearpage	
+
+% figure B8 %
+\begin{figure}[h!]
+	\centering
+	\caption{Worker-level Earnings By Tradable Sectors vs. Non-tradable Sectors (Targets)}	
+	\label{figureB8}
+	\subfloat[Stayers]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/worker/trade_stay/worker_t4earn_trade_stay_tar}}		\subfloat[Movers]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/worker/trade_f2c/worker_t4earn_trade_f2c_tar}}
+	\begin{flushleft}
+		\footnotesize{\textit{Notes}: These figures display event-study estimates for the impact of M\&As on log of total earnings for workers at target firms, separately for those in tradable sectors and for those in non-tradable sectors. Panel (a) displays the estimates for stayers and panel (b) displays the estimates for workers moving from target firms within the first two years after the event. The dashed lines indicate 95 percent confidence intervals where the standard errors are two-way clustered at the worker-firm level. The M\&A event is in year 0 and the coefficient estimate is normalized to be zero in year -1.}
+	\end{flushleft}
+\end{figure}
+\clearpage
+
+% figure B9 %
+\begin{figure}[h!]
+	\centering
+	\caption{Worker-level Earnings By Within Industry vs. Across Industry (Targets)}	
+	\label{figureB9}
+	\subfloat[Stayers]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/worker/within_stay/worker_t4earn_within_stay_tar}}		\subfloat[Movers]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/worker/within_f2c/worker_t4earn_within_f2c_tar}}
+	\begin{flushleft}
+		\footnotesize{\textit{Notes}: These figures display event-study estimates for the impact of M\&As on log of total earnings for workers at target firms, separately for those involved in (horizontal) M\&As that happen within the same industry and for those involved in (vertical) M\&As that happen across different industries. Panel (a) displays the estimates for stayers and panel (b) displays the estimates for workers moving from target firms within the first two years after the event. The dashed lines indicate 95 percent confidence intervals where the standard errors are two-way clustered at the worker-firm level. The M\&A event is in year 0 and the coefficient estimate is normalized to be zero in year -1.}
+	\end{flushleft}
+\end{figure}
+\clearpage
+
+% figure B10 %
+\begin{figure}[h!]
+	\centering
+	\caption{Workers Moving from Targets -- By Worker Age (Targets)} 
+	\label{figureB10}
+	\subfloat[log(Earnings)]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/worker/age_f2c/worker_t4earn_age_f2c_tar}} 
+	\subfloat[Transition]{\includegraphics[width=75mm]{../../../MnA_Canada/outputs/figures/worker/age_f2c/worker_moved_age_f2c_tar}} \\
+	
+	\begin{flushleft}
+		\footnotesize{\textit{Notes}: These figures display event-study estimates of the impact of M\&As on worker-level outcomes for workers moving from target firms within the first two years after the event, separately for various age groups. Panel (a) shows the estimates for log of total earnings. Panel (b) shows the estimates for job transition probabilities. Panel (c) shows the estimates for employer fixed effects. The dashed lines indicate 95 percent confidence intervals where the standard errors are two-way clustered at the worker and firm level. The M\&A event is in year 0 and the coefficient estimate is normalized to be zero in year -1.}
+	\end{flushleft}
+\end{figure}
+\clearpage
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%		APPENDIX B - TABLES	  %
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+% table B1 %
+\begin{table}[h!]
+	\centering
+	\caption{Worker-level Earnings By National M\&As vs. Local M\&As (Targets)}
+	\label{tableB1}
+	\begin{threeparttable}[c]
+			\begin{tabular}{l*{6}{c}}
+				\toprule
+				\input{../../../MnA_Canada/outputs/tables/worker_national_f2c}
+			\end{tabular}
+		\begin{flushleft}
+			\footnotesize {\textit{Notes}: This table reports the difference-in-differences estimates of the impact of M\&As on log of total earnings for workers at target firms, separately for those involved in national M\&As and for those involved in local M\&As. Columns (1) and column (2) display the estimates for stayers and for workers moving from target firms within the first two years after the event, respectively. The standard errors are two-way clustered at the worker and firm level.}
+		\end{flushleft}
+	\end{threeparttable}
+\end{table}
+\clearpage
+
+% table B2 %
+\begin{table}[h!]
+	\centering
+	\caption{Worker-level Earnings By Acquisition vs. Merger (Targets)}
+	\label{tableB2}
+	\begin{threeparttable}[c]
+			\begin{tabular}{l*{6}{c}}
+				\toprule
+				\input{../../../MnA_Canada/outputs/tables/worker_deal_type_f2c}
+			\end{tabular}		
+		\begin{flushleft}
+			\footnotesize {\textit{Notes}: This table reports the difference-in-differences estimates of the impact of M\&As on log of total earnings for workers at target firms, separately for those involved in acquisitions and for those involved in mergers. Columns (1) and column (2) display the estimates for stayers and for workers moving from target firms within the first two years after the event, respectively. The standard errors are two-way clustered at the worker and firm level.}
+		\end{flushleft}
+	\end{threeparttable}
+\end{table}
+\clearpage
+
+% table B3 %
+\begin{table}[h!]
+	\centering
+	\caption{Worker-level Earnings By Within Market M\&As vs. Across Market M\&As (Targets)}	
+	\label{tableB3}
+	\begin{threeparttable}
+			\begin{tabular}{l*{6}{c}}
+				\toprule
+				\input{../../../MnA_Canada/outputs/tables/worker_market_f2c}
+			\end{tabular}		
+		\begin{flushleft}
+			\footnotesize {\textit{Notes}: This table reports the difference-in-differences estimates of the impact of M\&As on log of total earnings for workers at target firms, separately for those involved in M\&As that happen across different labor markets (defined at the four-digit NAICS by commuting zone) and for those involved in M\&As that happen within the same labor market. Columns (1) and column (2) display the estimates for stayers and for workers moving from target firms within the first two years after the event, respectively. The standard errors are two-way clustered at the worker and firm level.}
+		\end{flushleft}
+	\end{threeparttable}
+\end{table}
+\clearpage
+
+% table B4 %
+\begin{table}[h!]
+	\centering
+	\caption{Distribution of HHI across labor markets}
+	\label{tableB4}
+	\begin{threeparttable}[c]
+			\begin{tabular}{l*{6}{c}}
+				\toprule
+				\input{../../../MnA_Canada/outputs/tables/hhi_dist}
+			\end{tabular}
+		\begin{flushleft}
+			\footnotesize {\textit{Notes}: This table reports summary statistics (average, median, min and max) on concentration, measured by HHI, (1) across all labor markets in the entire sample, (2) across labor markets with at least one M\&A event in the entire sample, and (3) across labor markets with at least one M\&A event in the matched analysis sample.}
+		\end{flushleft}
+	\end{threeparttable}
+\end{table}
+\clearpage
+
+% table B5 %
+\begin{table}[h!]
+	\centering
+	\caption{Worker-level Earnings By Initial Level of HHI (Targets)}
+	\label{tableB5}
+	\begin{threeparttable}[c]
+			\begin{tabular}{l*{6}{c}}
+				\toprule
+				\input{../../../MnA_Canada/outputs/tables/worker_emp_5_f2c}
+			\end{tabular}	
+		\begin{flushleft}
+			\footnotesize {\textit{Notes}: This table reports the difference-in-differences estimates of the impact of M\&As on log of total earnings for workers at target firms, separately for those in markets with initially low level of concentration (first quintile) and for those in markets with initially high level of concentration (fifth quintile). Columns (1) and column (2) display the estimates for stayers and for workers moving from target firms within the first two years after the event, respectively. The standard errors are two-way clustered at the worker and firm level.}
+		\end{flushleft}
+	\end{threeparttable}
+\end{table}
+\clearpage
+
+% table B6 %
+\begin{table}[h!]
+	\centering
+	\caption{Worker Earnings - By Initial Level of Flows-Adjusted HHI (Targets)}
+	\label{tableB6}
+	\begin{threeparttable}[c]
+			\begin{tabular}{l*{6}{c}}
+				\toprule
+				\input{../../../MnA_Canada/outputs/tables/worker_ghhi_5_f2c}
+			\end{tabular}
+		\begin{flushleft}
+			\footnotesize {\textit{Notes}: This table reports the difference-in-differences estimates of the impact of M\&As on log of total earnings for workers at target firms, separately for those in markets with initially low level of concentration (first quintile) and for those in markets with initially high level of concentration (fifth quintile). Columns (1) and column (2) display the estimates for stayers and for workers moving from target firms within the first two years after the event, respectively. The standard errors are two-way clustered at the worker and firm level.}
+		\end{flushleft}
+	\end{threeparttable}
+\end{table}
+\clearpage
+
+
+% table B7 %
+\begin{table}[h!]
+	\centering
+	\caption{Difference-in-differences Estimates on Firms' Sales, Markups, and Payouts}
+	\label{tableB8}
+	\begin{threeparttable}
+			\begin{tabular}{l*{6}{c}}
+				\toprule
+				\input{../../../MnA_Canada/outputs/tables/firm_sales}
+			\end{tabular}
+		\begin{flushleft}
+			\footnotesize {\textit{Notes}: This table reports the difference-in-differences estimates for the impact of M\&As on firms' sales, markups, and realized capital gains. Columns (1) and (2) report the estimates for target firms and for acquiring firms involved in acquisitions, respectively. Columns (3) and (4) report the estimates on the aggregate firm-level (targets and acquirers pooled) outcomes, for those involved in acquisitions and for those involved in mergers, respectively. The standard errors are clustered at the firm level.}
+		\end{flushleft}
+	\end{threeparttable}
+\end{table}
+\clearpage
+
+% table B8 %
+\begin{table}[h!]
+	\centering
+	\caption{Worker-level Earnings By Tradable Sectors vs. Non-tradable Sectors (Targets)}
+	\label{tableB8}
+	\begin{threeparttable}[c]
+			\begin{tabular}{l*{6}{c}}
+				\toprule
+				\input{../../../MnA_Canada/outputs/tables/worker_trade_f2c}
+			\end{tabular}		
+		\begin{flushleft}
+			\footnotesize {\textit{Notes}: This table reports the difference-in-differences estimates of the impact of M\&As on log of total earnings for workers at target firms, separately for those in tradable sectors and for those in non-tradable sectors. Columns (1) and column (2) display the estimates for stayers and for workers moving from target firms within the first two years after the event, respectively. The standard errors are two-way clustered at the worker and firm level.}
+		\end{flushleft}
+	\end{threeparttable}
+\end{table}
+\clearpage
+
+% table B9 %
+\begin{table}[h!]
+	\centering
+	\caption{Worker-level Earnings By Within Industry vs. Across Industry (Targets)}
+	\label{tableB9}
+	\begin{threeparttable}[c]
+			\begin{tabular}{l*{6}{c}}
+				\toprule
+				\input{../../../MnA_Canada/outputs/tables/worker_within_f2c}
+			\end{tabular}
+		\begin{flushleft}
+			\footnotesize {\textit{Notes}: This table reports the difference-in-differences estimates of the impact of M\&As on log of total earnings for workers at target firms, separately for those involved in M\&As that happen across different industries and for those involved in M\&As that happen within the same industry. Columns (1) and column (2) display the estimates for stayers and for workers moving from target firms within the first two years after the event, respectively. The standard errors are two-way clustered at the worker and firm level.}
+		\end{flushleft}
+	\end{threeparttable}
+\end{table}
+\clearpage
+
+% table B10 %
+\begin{table}[h!]
+	\centering
+	\caption{Workers Moving from Targets -- By Worker Age (Targets)}
+	\label{tableB10}
+	\begin{threeparttable}[c]
+			\begin{tabular}{l*{6}{c}}
+				\toprule
+				\input{../../../MnA_Canada/outputs/tables/worker_age4_f2c}
+			\end{tabular}
+		\begin{flushleft}
+			\footnotesize {\textit{Notes}: This table reports the difference-in-differences estimates for the impacts of M\&As on workers moving from target firms within the first two years after the event across various age groups. Column (1) displays the estimates log of total earnings. Column (2) displays the estimates for the transition probabilities. Column (3) displays the estimates for the employer fixed effects. The standard errors are two-way clustered at the worker and firm level.}
+		\end{flushleft}
+	\end{threeparttable}
+\end{table}
+\clearpage 
