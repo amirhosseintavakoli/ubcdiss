@@ -304,81 +304,79 @@ Future work could also examine additional mechanisms, such as worker mobility or
 % 	FIGURES  %
 % 			 %
 %%%%%%%%%%%%%%
-% el_general %
-\begin{figure}
-	\caption{Expenditure Limit Schedule}	
-	\centering
-	\includegraphics{../../../SRED/output/figures/EL_figures/el_general.pdf}
-	\label{el_general}
-	\begin{flushleft}
-		\footnotesize{\textit{Notes}: This graph shows the general SRED tax credit schedule. All CCPC firms are eligible for 35 percent refundable tax credits up to a threshold called Expenditure Limit -- the black solid line -- which is a function of lagged taxable income. If a firm's R\&D expenditure exceed the Expenditure Limit, its marginal tax credit rate drops to 20 percent and the tax credits will be nonrefundable. $EL^{max}_{t}$ is maximum expenditure limit, $z^{top*}_{t}$ is start of phase-out threshold, and $z^{bottom*}_{t}$. is end of phase-out threshold.}
-	\end{flushleft}	
-\end{figure}
-% N_binscatter %
-\begin{figure}
-	\centering
-	\caption{McCrary Test For Manipulation at the Kink}	
-	\label{N_binscatter}
-	\includegraphics{../../../SRED/output/figures/stats/N_binscatter.pdf}
-	\begin{flushleft}
-		\footnotesize{\textit{Notes}: This figure reports the McCrary test for discontinuity in distribution of lagged taxable income at the normalized kink point. Estimation sample includes CCPC firms with lagged taxable income within \$200k of the kink point. Section \ref{empirical} describe the sample selection criteria. }
-	\end{flushleft}
-\end{figure}
-% avg_sred_binscatter %
-\begin{figure}
-	\centering
-	\caption{Kink in Average SRED Expenditure}
-	\label{avg_sred_binscatter}
-	\includegraphics{../../../SRED/output/figures/stats/avg_sred_binscatter.pdf} 
-	\begin{flushleft}
-		\footnotesize{\textit{Notes}: This figure reports the average R\&D expenditure for firms within each \$10k bins around the kink point. I pooled the data from all kink across 2002-2019 period. Section \ref{empirical} describe the sample selection criteria. }
-	\end{flushleft}	
-\end{figure}
-% bandwidth %
-\begin{figure}
-	\centering
-	\caption{Tax Credits Impact by Bandwidth}
-	\label{bandwidth}
-	\includegraphics{../../../SRED/output/figures/stats/bandwidth.pdf} 
-	\begin{flushleft}
-		\footnotesize{\textit{Notes}: This figures plots the regression kink estimates corresponding to Equation \ref{equ:static_rkd} using a wider selection of bandwidth around the kink point. The outcome variable is R\&D expenditure. The bandwidth selection is ranging from \$40k to \$100k with \$5k steps. The red dash line shows the baseline estimate based on \$67,600 bandwidth, which suggested by \cite{calonico2014robust}' method.}
-	\end{flushleft}	
-\end{figure}
-
-\begin{figure}
-	\centering
-	\caption{Placebo Kink Point}
-	\label{false_kink}
-	\includegraphics{../../../SRED/output/figures/stats/false_kink.pdf} 
-	\begin{flushleft}
-		\footnotesize{\textit{Notes}: This figures plots the regression kink estimates corresponding to Equation \ref{equ:static_rkd} for a wide selection of placebo kink points. The placebo kink point selection is ranging from -\$100k to \$100k with \$10k steps. The true kink point is at 0 after normalization. The red dash line shows the baseline estimate for this kink point. The figure show that the relationship between R\&D expenditure and the EL (and lagged taxable income) quickly disappears as the placebo kink point gets further from 0.}
-		
-	\end{flushleft}	
-\end{figure}
-\clearpage
+%% el_general %
+%\begin{figure}
+%	\caption{Expenditure Limit Schedule}	
+%	\centering
+%	\includegraphics{../../../SRED/output/figures/EL_figures/el_general.pdf}
+%	\label{el_general}
+%	\begin{flushleft}
+%		\footnotesize{\textit{Notes}: This graph shows the general SRED tax credit schedule. All CCPC firms are eligible for 35 percent refundable tax credits up to a threshold called Expenditure Limit -- the black solid line -- which is a function of lagged taxable income. If a firm's R\&D expenditure exceed the Expenditure Limit, its marginal tax credit rate drops to 20 percent and the tax credits will be nonrefundable. $EL^{max}_{t}$ is maximum expenditure limit, $z^{top*}_{t}$ is start of phase-out threshold, and $z^{bottom*}_{t}$. is end of phase-out threshold.}
+%	\end{flushleft}	
+%\end{figure}
+%% N_binscatter %
+%\begin{figure}
+%	\centering
+%	\caption{McCrary Test For Manipulation at the Kink}	
+%	\label{N_binscatter}
+%	\includegraphics{../../../SRED/output/figures/stats/N_binscatter.pdf}
+%	\begin{flushleft}
+%		\footnotesize{\textit{Notes}: This figure reports the McCrary test for discontinuity in distribution of lagged taxable income at the normalized kink point. Estimation sample includes CCPC firms with lagged taxable income within \$200k of the kink point. Section \ref{empirical} describe the sample selection criteria. }
+%	\end{flushleft}
+%\end{figure}
+%% avg_sred_binscatter %
+%\begin{figure}
+%	\centering
+%	\caption{Kink in Average SRED Expenditure}
+%	\label{avg_sred_binscatter}
+%	\includegraphics{../../../SRED/output/figures/stats/avg_sred_binscatter.pdf} 
+%	\begin{flushleft}
+%		\footnotesize{\textit{Notes}: This figure reports the average R\&D expenditure for firms within each \$10k bins around the kink point. I pooled the data from all kink across 2002-2019 period. Section \ref{empirical} describe the sample selection criteria. }
+%	\end{flushleft}	
+%\end{figure}
+%% bandwidth %
+%\begin{figure}
+%	\centering
+%	\caption{Tax Credits Impact by Bandwidth}
+%	\label{bandwidth}
+%	\includegraphics{../../../SRED/output/figures/stats/bandwidth.pdf} 
+%	\begin{flushleft}
+%		\footnotesize{\textit{Notes}: This figures plots the regression kink estimates corresponding to Equation \ref{equ:static_rkd} using a wider selection of bandwidth around the kink point. The outcome variable is R\&D expenditure. The bandwidth selection is ranging from \$40k to \$100k with \$5k steps. The red dash line shows the baseline estimate based on \$67,600 bandwidth, which suggested by \cite{calonico2014robust}' method.}
+%	\end{flushleft}	
+%\end{figure}
+%
+%\begin{figure}
+%	\centering
+%	\caption{Placebo Kink Point}
+%	\label{false_kink}
+%	\includegraphics{../../../SRED/output/figures/stats/false_kink.pdf} 
+%	\begin{flushleft}
+%		\footnotesize{\textit{Notes}: This figures plots the regression kink estimates corresponding to Equation \ref{equ:static_rkd} for a wide selection of placebo kink points. The placebo kink point selection is ranging from -\$100k to \$100k with \$10k steps. The true kink point is at 0 after normalization. The red dash line shows the baseline estimate for this kink point. The figure show that the relationship between R\&D expenditure and the EL (and lagged taxable income) quickly disappears as the placebo kink point gets further from 0.}
+%		
+%	\end{flushleft}	
+%\end{figure}
+%\clearpage
 %%%%%%%%%%%%%%
 %			 %			
 % 	TABLES 	 %
 % 			 %
 %%%%%%%%%%%%%%
 % firm_summary_stat %
-\begin{table}[h!]
-	\centering
-	\caption{Descriptive Statistics on Firms}
-	\label{firm_summary_stat}
-	\begin{threeparttable}
-		\resizebox{0.85\width}{!}{
-			\begin{tabular}{l*{6}{c}}
-				\hline\hline
-				\input{../../../SRED/output/tables/stats/firm_summary_stats}
-				\hline \hline
-			\end{tabular}
-		}
-		\begin{flushleft}
-			\footnotesize {\textit{Notes}:This table reports descriptive statistics on the firm sample, measured one year prior to the treatment. Panel A reports firm characteristics such as R\&D expenditure, share of R\&D wages out of total payroll, employment, investment, average wages, leverage ratio, retained earnings scaled by total assets, and firm age. Columns (1) and (3) report these statistics, respectively, for all treated firms and for treated R\&D-intensive firms, based on R\&D expenditure scaled by revenue. See section \ref{results} for more details. Column (2) and (4) report these statistics for their respective control firms. Panel B reports the distribution of firms in the matched sample across 2-digit NAICS sectors. Other sectors include (1) Agriculture, forestry, and fishing, (2) Real estate and rental and leasing, (3) Arts, entertainment and recreation, (4) Accommodation and food services, (5) retail trades, (6) Other services, and (9) Public administration. }
-		\end{flushleft}
-	\end{threeparttable}
-\end{table}
+%\begin{table}[h!]
+%	\centering
+%	\caption{Descriptive Statistics on Firms}
+%	\label{firm_summary_stat}
+%	\begin{threeparttable}
+%		\resizebox{0.85\width}{!}{
+%			\begin{tabular}{l*{6}{c}}
+%				\input{../../../SRED/output/tables/stats/firm_summary_stats}
+%			\end{tabular}
+%		}
+%		\begin{flushleft}
+%			\footnotesize {\textit{Notes}:This table reports descriptive statistics on the firm sample, measured one year prior to the treatment. Panel A reports firm characteristics such as R\&D expenditure, share of R\&D wages out of total payroll, employment, investment, average wages, leverage ratio, retained earnings scaled by total assets, and firm age. Columns (1) and (3) report these statistics, respectively, for all treated firms and for treated R\&D-intensive firms, based on R\&D expenditure scaled by revenue. See section \ref{results} for more details. Column (2) and (4) report these statistics for their respective control firms. Panel B reports the distribution of firms in the matched sample across 2-digit NAICS sectors. Other sectors include (1) Agriculture, forestry, and fishing, (2) Real estate and rental and leasing, (3) Arts, entertainment and recreation, (4) Accommodation and food services, (5) retail trades, (6) Other services, and (9) Public administration. }
+%		\end{flushleft}
+%	\end{threeparttable}
+%\end{table}
 %\clearpage
 %% worker_summary_stats%
 %\begin{table}[h!]
