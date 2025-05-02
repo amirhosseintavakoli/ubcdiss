@@ -29,15 +29,15 @@ Second, this paper builds on the existing literature that studies the efficacy o
 
 Finally, this paper relates to the literature on technological change and skill demand. The closest paper to mine is \citet{lindner2022firm}, who find an increase in the college premium and the relative demand for skill. Exploiting the introduction of a new R\&D tax credits in Norway, they estimate that treated firms experience a 10.4 percent increase in the college to non-college employment ratio.\footnote{\citet{boler2015technology} also explore the impact of this tax credit on change in skill demand and find similar results.} However, I do not find evidence of a change in worker composition in favor of high-skill workers. I find that treated firms increase employment primarily by retaining incumbent (skilled and unskilled) workers rather than hiring more skilled workers. My findings suggest that technological change, e.g., increased productivity, is unlikely skill-biased. Relatedly, I contribute to the endogenous growth literature highlighting the impact of R\&D expenditure on productivity \citep{romer1990endogenous,hall1995exploring}. For instance, constructing an endogenous growth model, \citet{doraszelski2013r} show how R\&D affects the productivity growth across firms and over time. Exploiting the firm-level data and estimating total factor productivity a l{\'a} \citet{ackerberg2015identification}, I provide empirical evidence that R\&D tax credits increase total factor productivity. Also consistent with \citet{doraszelski2013r}, I find that interaction between current and past R\&D expenditures contribute to productivity growth in that R\&D expenditure is persistent, and R\&D-intensive firms tend to respond more strongly to tax credit eligibility.
 
-The rest of the paper is organized as follows. Section \ref{institution} summarizes the institutional background of SRED tax credits. Section \ref{empirical} presents the regression kink design framework and introduces the data. Section \ref{results} presents the main results. Section \ref{mechanism} discusses the heterogeneity results and potential mechanism explaining the results. Section \ref{taxpriceelasticity} computes the implied tax-adjusted user cost of R\&D tax credits. Section \ref{conclusion} concludes.
+The rest of the paper is organized as follows. Section \ref{ch1_institution} summarizes the institutional background of SRED tax credits. Section \ref{ch1_empirical} presents the regression kink design framework and introduces the data. Section \ref{ch1_results} presents the main results. Section \ref{ch1_mechanism} discusses the heterogeneity results and potential mechanism explaining the results. Section \ref{ch1_taxpriceelasticity} computes the implied tax-adjusted user cost of R\&D tax credits. Section \ref{ch1_conclusion} concludes.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Institutional Background} 
-\label{institution}
+\label{ch1_institution}
 
 The Canadian government has a long history of supporting R\&D activities through tax policies. As early as 1994, firms could deduct 100 percent of their scientific research expenditure from their taxable income. In 1986, the government expanded their definition of R\&D expenditure by including experimental development and introduced the term Scientific Research and Experimental Development (SRED) which to encourage R\&D activities.\footnote{See the \href{https://www.canada.ca/en/revenue-agency/services/scientific-research-experimental-development-tax-incentive-program/evolution-program-a-historical-perspective.html}{link} for details about the evolution of SRED program in Canada.} The Scientific Research and Experimental Development (SRED) is the main federal tax incentive program to encourage all companies to conduct research and development in Canada. The program provides an investment tax credit for qualifying R\&D expenditures, which fall under four main categories: (i) Basic Research (aimed at advancing the scientific knowledge without a practical application in view), (ii) Applied Research (aimed at advancing scientific knowledge with a practical application in view), (iii) Experimental Development (aimed at generating or discovering technological knowledge or know-how in order to develop or improve materials, devices, products, or processes, including incremental improvements), and (iv) Support work (tasks which directly support basic research, applied research, or experimental development work such as  engineering, design, and data collection). Moreover, the following work is ineligible R\&D expenditure under SRED: market research, quality control tests, prospecting, exploring or drilling for, or producing, minerals, petroleum or natural gas as well as purchasing proprietary knowledge such as patents.\footnote{In this paper, I cannot distinguish between different categories of qualifying R\&D expenditure, however, in future research, one can explore the importance of SRED tax credits for basic research vs. other R\&D activities as emphasized by \citet{akcigit2021back}.}
 
-SRED is a two-tier tax credits which provides an investment tax credits at the general rate of 20 percent for all firms.\footnote{As of January 1, 2014, the general credit rate is 15 percent.} Small and medium-sized Canadian Controlled Private Corporations (CCPCs) are eligible for 35 percent credit rate on R\&D expenditures up to a threshold called the Expenditure Limit (EL). The EL is a kinked function of prior-year taxable income and prior-year taxable capital employed in Canada.\footnote{Since taxable capital is only relevant for a small share of firms in the analysis sample, I abstract it from my formulation.} The function, as shown in Figure \ref{el_general}, can be characterized by three parameters: Maximum expenditure limit, $EL^{max}_{t}$, start of phase-out threshold, $z^{top*}_{t}$, and end of phase-out threshold, $z^{bottom*}_{t}$. The EL function for firm $j$ in year $t$ can be written as:
+SRED is a two-tier tax credits which provides an investment tax credits at the general rate of 20 percent for all firms.\footnote{As of January 1, 2014, the general credit rate is 15 percent.} Small and medium-sized Canadian Controlled Private Corporations (CCPCs) are eligible for 35 percent credit rate on R\&D expenditures up to a threshold called the Expenditure Limit (EL). The EL is a kinked function of prior-year taxable income and prior-year taxable capital employed in Canada.\footnote{Since taxable capital is only relevant for a small share of firms in the analysis sample, I abstract it from my formulation.} The function, as shown in Figure \ref{ch1_el_general}, can be characterized by three parameters: Maximum expenditure limit, $EL^{max}_{t}$, start of phase-out threshold, $z^{top*}_{t}$, and end of phase-out threshold, $z^{bottom*}_{t}$. The EL function for firm $j$ in year $t$ can be written as:
 
 \begin{equation}
 	EL_{jt} = 
@@ -46,20 +46,20 @@ SRED is a two-tier tax credits which provides an investment tax credits at the g
 		EL^{max}_{t} - 10(z^{top*}_{t} - TY_{j(t-1)} ) & \text{if } z^{top*}_{t} < TY_{j(t-1)} \leq z^{bottom*}_{t} \\
 		0 & \text{if } TY_{jt} > z^{bottom*}_{t}
 	\end{cases}
-	\label{equ:el}
+	\label{ch1_equ:el}
 \end{equation}
 
-\noindent where $EL_{jt}$ is firm $j$'s EL at year $t$, $TI_{j(t-1)}$ is lagged taxable income. In my empirical design, I exploit the kinked relationship of EL and lagged taxable income, which provides a credible exogenous variation in tax credits generosity. While \citet{agrawal2020tax, dechezlepretre2023tax} exploit a change in the eligibility threshold over time to identify the impact of R\&D tax credits, here the identification comes from the kinked relationship between lagged taxable income and EL (i.e. cross-sectional variation in the data). I will discuss the identification in more details in Section \ref{empirical}.
+\noindent where $EL_{jt}$ is firm $j$'s EL at year $t$, $TI_{j(t-1)}$ is lagged taxable income. In my empirical design, I exploit the kinked relationship of EL and lagged taxable income, which provides a credible exogenous variation in tax credits generosity. While \citet{agrawal2020tax, dechezlepretre2023tax} exploit a change in the eligibility threshold over time to identify the impact of R\&D tax credits, here the identification comes from the kinked relationship between lagged taxable income and EL (i.e. cross-sectional variation in the data). I will discuss the identification in more details in Section \ref{ch1_empirical}.
 
 \textbf{Reforms.} The SRED tax credit schedule, part of the Canadian Federal Budget, is revised annually and publicly announced by the Ministry of Finance. Firms are generally unaware of specific changes to the tax credit schedule within each tax year.\footnote{During the period analyzed (2001–2019), three federal administrations governed Canada, each with distinct fiscal priorities, making the predictability of SRED tax credit generosity challenging. The Liberal government, led by Jean Chrétien (until 2003) and Paul Martin (2003–2006), was succeeded by the Conservative government under Stephen Harper (2006–2015), followed by the Liberal government led by Justin Trudeau (2015-present).} Over this period, the SRED tax credits schedule underwent four significant reforms in 2004, 2006, 2008, and 2009, illustrated in Figure \hyperlink{el_03_09}{A1}. In 2004, the phase-out thresholds were adjusted, with the lower bound moving from \$200,000 to \$300,000 and the upper bound from \$400,000 to \$500,000. In 2006, the thresholds were further adjusted to range from \$400,000 to \$600,000. In 2008, two substantial changes were introduced: an increase in the maximum expenditure limit to \$3 million and an extension of the phase-out upper threshold to \$700,000. Finally, in 2009, the phase-out region was extended once more, from \$500,000 to \$800,000. . Despite the reforms, in all years, the kinked relationship between the lagged taxable income and EL, and more importantly, the slope of this relationship in the phase-out region remained unchanged.
 
-\textbf{Top Kink vs. Bottom Kink.} Figure \ref{el_general} shows the presence of two kink points in the relationship between lagged taxable income and the EL: Top kink at $z^{top*}_{t}$ and the bottom kink $z^{bottom*}_{t}$. For the rest of the paper I focus only on the bottom kink for two reasons. First, the top kink coincides with another policy aimed at small CCPCs. Small Business Deduction is an important policy that provides a reduced corporate tax rate their business income for small CCPCs. In particular, Table \hyperlink{sbd_threshold}{A1} shows that Small Business Deduction threshold coincides with top kink, $z^{top*}_{t}$. Since the policy creates a cross-sectional variation among firm below and above the threhold, it can bias the estimate of the R\&D tax credits. Second, the policy implications of firms around the top kink and the bottom kink is quite different. The estimand in bottom kink identifies the response of firms that just become eligible for R\&D tax credits. The estimand in the top kink identifies the response of firms that have close to maximum expenditure limit, $EL^{max}_{t}$. Since a small share of firms reach or cross the maximum expenditure limit, the policy implications of the estimands are different and potentially less interesting.
+\textbf{Top Kink vs. Bottom Kink.} Figure \ref{ch1_el_general} shows the presence of two kink points in the relationship between lagged taxable income and the EL: Top kink at $z^{top*}_{t}$ and the bottom kink $z^{bottom*}_{t}$. For the rest of the paper I focus only on the bottom kink for two reasons. First, the top kink coincides with another policy aimed at small CCPCs. Small Business Deduction is an important policy that provides a reduced corporate tax rate their business income for small CCPCs. In particular, Table \hyperlink{sbd_threshold}{A1} shows that Small Business Deduction threshold coincides with top kink, $z^{top*}_{t}$. Since the policy creates a cross-sectional variation among firm below and above the threhold, it can bias the estimate of the R\&D tax credits. Second, the policy implications of firms around the top kink and the bottom kink is quite different. The estimand in bottom kink identifies the response of firms that just become eligible for R\&D tax credits. The estimand in the top kink identifies the response of firms that have close to maximum expenditure limit, $EL^{max}_{t}$. Since a small share of firms reach or cross the maximum expenditure limit, the policy implications of the estimands are different and potentially less interesting.
 
 %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 \section{Empirical Strategy} 
-\label{empirical}
+\label{ch1_empirical}
 
-This section describes the empirical design to estimate the causal effect of generosity of SRED tax credits on firm-level and worker-level outcomes. As discussed in Section \ref{institution}, I exploit the kink in the relationship between firms' lagged taxable income and their expenditure limit to identify the impact of the tax credits. Next I describe my data and outcomes variables of interest and close with some descriptive statistics on firms and workers.
+This section describes the empirical design to estimate the causal effect of generosity of SRED tax credits on firm-level and worker-level outcomes. As discussed in Section \ref{ch1_institution}, I exploit the kink in the relationship between firms' lagged taxable income and their expenditure limit to identify the impact of the tax credits. Next I describe my data and outcomes variables of interest and close with some descriptive statistics on firms and workers.
 
 \subsection{Estimating the Impact on Firms using a Regression Kink Design}
 
@@ -67,7 +67,7 @@ Suppose firm $j$ is eligible for the more generous tax credits up to the expendi
 
 \begin{equation}
 	y_{j} = \kappa + EL_{j}\theta + u_{j}
-	\label{equ:interest_formula}
+	\label{ch1_equ:interest_formula}
 \end{equation}
 
 where $\theta$ is the marginal impact of an increase in tax credits generosity and $u_{j}$ represents all other determinants of the outcome. But R\&D expenditure may be correlated with other firm characteristics. For instance, larger firms may access to more capital - physical or human - to invest in R\&D activities. This will yield a biased estimate of $\theta$.
@@ -80,18 +80,18 @@ To causally estimate $\theta$, I exploit the presence of a kinked schedule in th
 	\left[
 	\beta_p (z_j)^p + \gamma_p (z_j)^p\cdot\mathbbm{1}\{ z_j \ge 0 \}
 	\right] + X_j + \epsilon_j
-	\label{equ:static_rkd}
+	\label{ch1_equ:static_rkd}
 \end{equation}
 
 \noindent where $X_j$ is a set control variables such as lagged dependent variable, firm age, industry fixed effects, and province fixed effects.\footnote{As discussed by \citet{lee2010regression}, inclusion of controls is unnecessary for identification in RD [and similarly RK] designs. But to exploit the panel structure of the data and to increase precision, I include the lagged dependent variable as a baseline covariate. \citet{lee2010regression} say "In case where $Y_{it}$ is highly persistent over time, $Y_{it-1}$ may well be a very good predictor and has a very good chance of reducing the sampling error."} Standard errors are clustered at the firm level.
-Here $\gamma_1$ is the change in the slope of the relationship between the outcome and the running variable at the kink point. To interpret this parameter as the causal effect of an increase in EL, I scale it based on the relationship between the running variable and the EL. As mentioned in Section \ref{institution}, I focus on the bottom kink where the expenditure limit can be written as
+Here $\gamma_1$ is the change in the slope of the relationship between the outcome and the running variable at the kink point. To interpret this parameter as the causal effect of an increase in EL, I scale it based on the relationship between the running variable and the EL. As mentioned in Section \ref{ch1_institution}, I focus on the bottom kink where the expenditure limit can be written as
 
 \begin{equation}
 	EL_j(z_j) = -10z_j\times\mathbbm{1}\{ z_j < 0\} + 0\times\mathbbm{1}\{z_j \geq 0\}
-	\label{equ:bottom_kink_formula}
+	\label{ch1_equ:bottom_kink_formula}
 \end{equation}
 
-\noindent where $z_{j}$ is the normalized lagged taxable income (the running variable). If firm $j$'s lagged taxable income is below the kink, EL is a linear function of $z_j$. If firm $j$'s lagged taxable income is above the kink, EL is equal to zero. Since EL schedule is a deterministic function of lagged taxable income, the parameter of interest $\theta$ in Equation \ref{equ:interest_formula} can be written as
+\noindent where $z_{j}$ is the normalized lagged taxable income (the running variable). If firm $j$'s lagged taxable income is below the kink, EL is a linear function of $z_j$. If firm $j$'s lagged taxable income is above the kink, EL is equal to zero. Since EL schedule is a deterministic function of lagged taxable income, the parameter of interest $\theta$ in Equation \ref{ch1_equ:interest_formula} can be written as
 $$	\hat{\theta} = \frac{\frac{\partial y}{\partial z}\big|_{z = 0^+} - \frac{\partial y}{\partial z}\big|_{z = 0^-}}{\frac{\partial EL}{\partial z}\big|_{z = 0^+} - \frac{\partial EL}{\partial z}\big|_{z = 0^-} } = \frac{\tilde{\gamma_1}}{10}	$$
 
 Note that since I observe all firms with positive or zero R\&D expenditure, the estimates should be interpreted as Intention-To-Treat (ITT) effect. Moreover, this allows me to study the extensive margin as well as the intensive margin.
@@ -100,16 +100,16 @@ Note that since I observe all firms with positive or zero R\&D expenditure, the 
 
 The SRED tax credits schedule is part of the Canadian Federal Budget and is annually revised and announced by the Ministry of Finance. Firms are unlikely to be aware of the exact changes in the tax credit schedule during each tax year. Although the firms could manipulate their taxable income somewhat, I do not find any evidence of such manipulation around the kink. To present the graphical evidence supporting the no-manipulation assumption, I pool data from all the kinks in 2002-2019. I plot the running variable's pooled probability density function to detect potential manipulation at the kink point.
 
-Figure \ref{N_binscatter} shows the number of firms observed in each bin of lagged taxable income around the kink. The graph shows no sign of discontinuity in the relationship between the number of firms and the running variable at the kink point. The corresponding \citet{mccrary2008manipulation} test yields a discontinuity estimate of $-0.9802$ (p-value = $0.3270$), which is not statistically different from zero. I also extend the McCrary test to validate the continuity assumption of the first derivative of the p.d.f. around the kink. Following \citet{card2015inference, landais2015assessing}, I fit a series of polynomial models that allow the first- and higher-order derivatives of the number of firms at the kink. The change in the first-order derivative is not statistically different from zero.
+Figure \ref{ch1_N_binscatter} shows the number of firms observed in each bin of lagged taxable income around the kink. The graph shows no sign of discontinuity in the relationship between the number of firms and the running variable at the kink point. The corresponding \citet{mccrary2008manipulation} test yields a discontinuity estimate of $-0.9802$ (p-value = $0.3270$), which is not statistically different from zero. I also extend the McCrary test to validate the continuity assumption of the first derivative of the p.d.f. around the kink. Following \citet{card2015inference, landais2015assessing}, I fit a series of polynomial models that allow the first- and higher-order derivatives of the number of firms at the kink. The change in the first-order derivative is not statistically different from zero.
 
-Another testable implication of the RK design assumption is that the direct marginal effect of the running variable on observed covariates evolves smoothly with the running variable at kink. To test the smoothness assumption, I run a regression analogous to equation \ref{equ:static_rkd} where the outcome variables are covariates such as R\&D expenditure, employment, and investment at the year before the treatment ($\tau=-1$). Controls include firm age and lagged dependent variable (i.e., covariates at $t=-2$). Table \hyperlink{precov}{A2} reports the estimates showing that, before the treatment, there is no statistically significant difference between firms below and above the threshold across a range of covariates. In particular, estimates for R\&D expenditure have a negative sign (column (1)), which suggests that RK design captures the lower bound of eligibility on firm outcomes. 
+Another testable implication of the RK design assumption is that the direct marginal effect of the running variable on observed covariates evolves smoothly with the running variable at kink. To test the smoothness assumption, I run a regression analogous to equation \ref{ch1_equ:static_rkd} where the outcome variables are covariates such as R\&D expenditure, employment, and investment at the year before the treatment ($\tau=-1$). Controls include firm age and lagged dependent variable (i.e., covariates at $t=-2$). Table \hyperlink{precov}{A2} reports the estimates showing that, before the treatment, there is no statistically significant difference between firms below and above the threshold across a range of covariates. In particular, estimates for R\&D expenditure have a negative sign (column (1)), which suggests that RK design captures the lower bound of eligibility on firm outcomes. 
 %In Appendix A, I develop a Difference-in-Kink Regression design to address the potential existence of a kink in covariates before the treatment. !!!
 
 \textbf{Sample Restriction}. For the analysis sample, I impose the following restrictions. First, I focus on all R\&D firms, i.e., firms with positive R\&D expenditure in at least one year before the treatment, that operated as CCPC throughout the sample period. Second, I exclude firms with fewer than five workers the year before the treatment, thereby dropping small businesses with less economic impact. Third, I focus on firms operating in only one province the year before the treatment to avoid complications arising from firms re-allocating their R\&D activities in response to differences in provincial supports. Finally, to account for survival bias, firms exited after the treatment are kept in the sample and are given zero values for R\&D expenditures, patents, and employment.
 
 \subsection{Estimating the Impact on Workers using a Regression Kink Design}
 
-I estimate a similar RK model to Equation \ref{equ:static_rkd} to evaluate the impact of tax credits on worker-level outcomes:
+I estimate a similar RK model to Equation \ref{ch1_equ:static_rkd} to evaluate the impact of tax credits on worker-level outcomes:
 
 \begin{equation}
 	y_i = \alpha +
@@ -117,14 +117,14 @@ I estimate a similar RK model to Equation \ref{equ:static_rkd} to evaluate the i
 	\left[
 	\beta_p (z_{j(i)})^p + \gamma_p (z_{j(i)})^p\cdot\mathbbm{1}\{ z_{j(i)} \ge 0 \}
 	\right] + X_i + \epsilon_{i}
-	\label{equ:static_rkd_w}
+	\label{ch1_equ:static_rkd_w}
 \end{equation}
 
-\noindent where $y_j$ is the outcome of worker $i$, $z_{j(i)}$ is the lagged taxable income of firm $j$ where worker $i$ was employed at treatment, $X_i$ is a set control variables such as lagged dependent variable, worker age, industry fixed effects, and province fixed effects. Here $\gamma_1$ is the change in the slope of the relationship between the outcome and the running variable at the kink point. To interpret this parameter as the causal effect of an increase in EL, I scale it based on the relationship between the running variable and the EL. Since EL schedule is a deterministic function of lagged taxable income, the parameter of interest $\theta$, as in Equation \ref{equ:interest_formula}, is $\frac{\gamma_1}{10}$. Standard errors are clustered at the worker level.
+\noindent where $y_j$ is the outcome of worker $i$, $z_{j(i)}$ is the lagged taxable income of firm $j$ where worker $i$ was employed at treatment, $X_i$ is a set control variables such as lagged dependent variable, worker age, industry fixed effects, and province fixed effects. Here $\gamma_1$ is the change in the slope of the relationship between the outcome and the running variable at the kink point. To interpret this parameter as the causal effect of an increase in EL, I scale it based on the relationship between the running variable and the EL. Since EL schedule is a deterministic function of lagged taxable income, the parameter of interest $\theta$, as in Equation \ref{ch1_equ:interest_formula}, is $\frac{\gamma_1}{10}$. Standard errors are clustered at the worker level.
 
 \textbf{Sample Restriction}. For the analysis sample, I impose the following restrictions. First, I drop workers with multiple jobs the year before the treatment. Second, I limit the sample to workers continuously employed in a treated or control firm at least one year before the treatment, following \citet{arnold2023job, duan2024manufacturing}. This tenure restriction ensures that the analysis is on a sample of workers with attachment to the treated or control firms.
 
-\subsection{Data} \label{data}
+\subsection{Data} \label{ch1_data}
 
 This section describes the main datasets used for my analysis. The firm-level and worker-level information comes from the Canadian Employer-Employee Dynamics Database. 
 %The patent information comes from PatentsView and Patent Assignment Dataset that help constructing a patent-year panel to track each patent throughout the analysis sample.
@@ -137,18 +137,18 @@ Finally, following \citet{abowd1999high} (AKM), I estimate the firm-specific and
 
 \begin{equation}
 	y_{it} = \omega_i + \psi_{j(i,t)} + \tau_t + u_{it}.
-	\label{equ:akm}
+	\label{ch1_equ:akm}
 \end{equation}
 
 I use the estimated worker fixed effects $\hat{\omega}_i$ to categorize workers into high skills versus low skills. In particular, I label workers in the top 25 percentiles of worker fixed effects distribution across the entire workers sample as \textit{high skill}, and workers in the bottom 75 percentiles of worker fixed effects distribution as \textit{low skill}. The results are robust to various measures of skill (not reported).
 
 
-\subsection{Descriptive Statistics} \label{descriptivestats}
-The baseline sample contains 5,210 firms within a \$67,600 bandwidth of lagged taxable income around the normalized kink threshold, with 2,960 treated firms and 2,250 control firms. The choice of baseline bandwidth is based on \citet{calonico2014robust} optimal bandwidth approach using R\&D expenditure as the main outcome variable. The results are robust to alternative bandwidths (Figure \ref{bandwidth}.  All outcomes are winsorized at 1 percent to mitigate the impact of outliers. R\&D expenditures and patents are winsorized at 1 percent of non-zero values.
+\subsection{Descriptive Statistics} \label{ch1_descriptivestats}
+The baseline sample contains 5,210 firms within a \$67,600 bandwidth of lagged taxable income around the normalized kink threshold, with 2,960 treated firms and 2,250 control firms. The choice of baseline bandwidth is based on \citet{calonico2014robust} optimal bandwidth approach using R\&D expenditure as the main outcome variable. The results are robust to alternative bandwidths (Figure \ref{ch1_bandwidth}.  All outcomes are winsorized at 1 percent to mitigate the impact of outliers. R\&D expenditures and patents are winsorized at 1 percent of non-zero values.
 
-Table \ref{firm_summary_stat} shows the average value of key variables measured in the year before treatment ($\tau = -1$), separately for treated firms and control firms. Column (1) and (2) show the averages for all the firms in the baseline sample. Column (3) and (4) show the averages for R\&D intensive firms - measured by R\&D expenditure scaled by revenue. Reassuringly, treated firms and control firms, in both samples, are similar in terms of SRED Expenditure, revenue, investment, employment, average payroll, and average number of patents owned. R\&D intensive treated firms and their control firms have higher R\&D expenditure in levels, higher ratio of R\&D wages to total payroll, higher average wage, but have lower levels of employment and investment in physical capital relative to firms in the baseline sample. 
+Table \ref{ch1_firm_summary_stat} shows the average value of key variables measured in the year before treatment ($\tau = -1$), separately for treated firms and control firms. Column (1) and (2) show the averages for all the firms in the baseline sample. Column (3) and (4) show the averages for R\&D intensive firms - measured by R\&D expenditure scaled by revenue. Reassuringly, treated firms and control firms, in both samples, are similar in terms of SRED Expenditure, revenue, investment, employment, average payroll, and average number of patents owned. R\&D intensive treated firms and their control firms have higher R\&D expenditure in levels, higher ratio of R\&D wages to total payroll, higher average wage, but have lower levels of employment and investment in physical capital relative to firms in the baseline sample. 
 
-Table \ref{worker_summary_stats} shows the average value of key variables in the worker sample in the year before treatment ($\tau = -1$), separately for treated workers and control workers. Column (1) and (2) show the averages for workers at firms in the baseline sample. Column (3) and (4) show the averages for workers at R\&D intensive firms. Reassuringly, treated workers and control workers, in both sample, are similar in terms of earnings. Moreover, the worker composition at treated firms and control firms in terms of age, gender and tenure are quite similar. Workers at R\&D intensive firms, on average, earn more but are similar to the workers in the baseline sample.
+Table \ref{ch1_worker_summary_stats} shows the average value of key variables in the worker sample in the year before treatment ($\tau = -1$), separately for treated workers and control workers. Column (1) and (2) show the averages for workers at firms in the baseline sample. Column (3) and (4) show the averages for workers at R\&D intensive firms. Reassuringly, treated workers and control workers, in both sample, are similar in terms of earnings. Moreover, the worker composition at treated firms and control firms in terms of age, gender and tenure are quite similar. Workers at R\&D intensive firms, on average, earn more but are similar to the workers in the baseline sample.
 
 The majority of R\&D firms in the baseline sample are in manufacturing and services sector. In the subsample of R\&D-intensive firms, the share of firms in services sector substantially increases. The largest industries in this subsample are 5415 (Computer systems design and related services), 5416 (Management, scientific and technical consulting services), 5417 (Scientific research and development services).
 
@@ -158,15 +158,15 @@ The majority of R\&D firms in the baseline sample are in manufacturing and servi
 % 					   %
 %%%%%%%%%%%%%%%%%%%%%%%%
 \section{Results} 
-\label{results}
+\label{ch1_results}
 
 This section presents the main results, demonstrating that treated firms, on average, increase their R\&D expenditure relative to control firms. I then explore whether the results are driven by the intensive or extensive margin and the implications for the pass-through of tax credits to workers.  Next, I examine worker-level results, focusing on the impact on incumbent workers' earnings and retention rates. Finally, I show that my results are robust to alternative specification tests.
 
-In all tables, I report the estimates of the average treatment effect, $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$, where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{equ:static_rkd} and \ref{equ:static_rkd_w}. The denominator represents the deterministic change in slope of the EL schedule at the kink point from Equation \ref{equ:bottom_kink_formula}. Each estimate should be interpreted as the effect of a \$100\text{k} increase in EL on the mean outcome over a post-treatment window. I also report the elasticity with respect to the EL, $\epsilon = \theta \frac{EL^{max}}{\bar{y_j}}$, where $\bar{y_j}$ is the mean outcome variable before the treatment, and $EL^{max}$ is the maximum EL in the sample, e.g., \$676{,}000 in the baseline sample. Note that in the baseline sample, the average change in EL is \$26k with a standard deviation, which suggests 20 percent as the mean percentage change in EL. To side on caution, I report the results with respect to a 10 percent change in EL.
+In all tables, I report the estimates of the average treatment effect, $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$, where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{ch1_equ:static_rkd} and \ref{ch1_equ:static_rkd_w}. The denominator represents the deterministic change in slope of the EL schedule at the kink point from Equation \ref{ch1_equ:bottom_kink_formula}. Each estimate should be interpreted as the effect of a \$100\text{k} increase in EL on the mean outcome over a post-treatment window. I also report the elasticity with respect to the EL, $\epsilon = \theta \frac{EL^{max}}{\bar{y_j}}$, where $\bar{y_j}$ is the mean outcome variable before the treatment, and $EL^{max}$ is the maximum EL in the sample, e.g., \$676{,}000 in the baseline sample. Note that in the baseline sample, the average change in EL is \$26k with a standard deviation, which suggests 20 percent as the mean percentage change in EL. To side on caution, I report the results with respect to a 10 percent change in EL.
 
 \subsection{The Impact of Tax Credits on Firm-level Outcomes}
 
-\textbf{SRED Expenditure.} Table \ref{baseline} presents the RK estimate results corresponding to Equation \ref{equ:static_rkd}. Columns (1) to (3) report the estimates of the impact of tax credits on R\&D expenditure across various post-treatment windows, controlling for lagged dependent variables and firm age. Column (4) includes additional controls for industry fixed effects, while Column (5) adds province fixed effects. The preferred specification is in Column (3), where I estimate a large and statistically significant impact on R\&D expenditure. A \$100k increase in EL translates into an average \$5,976 increase (3.5 percent) in annual R\&D expenditure. In elasticity terms, a 10 percent increase in EL leads to a 2.3 percent increase in annual R\&D expenditure. Point estimates are stable across specifications. Table \ref{baseline} also shows that the impact of eligibility on R\&D expenditure increases over time. In Section \ref{taxpriceelasticity}, I discuss the price elasticity of R\&D expenditure.
+\textbf{SRED Expenditure.} Table \ref{ch1_baseline} presents the RK estimate results corresponding to Equation \ref{ch1_equ:static_rkd}. Columns (1) to (3) report the estimates of the impact of tax credits on R\&D expenditure across various post-treatment windows, controlling for lagged dependent variables and firm age. Column (4) includes additional controls for industry fixed effects, while Column (5) adds province fixed effects. The preferred specification is in Column (3), where I estimate a large and statistically significant impact on R\&D expenditure. A \$100k increase in EL translates into an average \$5,976 increase (3.5 percent) in annual R\&D expenditure. In elasticity terms, a 10 percent increase in EL leads to a 2.3 percent increase in annual R\&D expenditure. Point estimates are stable across specifications. Table \ref{ch1_baseline} also shows that the impact of eligibility on R\&D expenditure increases over time. In Section \ref{ch1_taxpriceelasticity}, I discuss the price elasticity of R\&D expenditure.
 
 \textbf{Extensive Margin vs. Intensive Margin.} To differentiate between the impacts on the extensive margin and the intensive margin, I estimate the effects of R\&D tax credits separately for R\&D-intensive firms and non-R\&D-intensive firms. To do so, I divide all the (treated and control) firms in the baseline sample based on their R\&D intensity prior to the treatment. I label firms in the top 25 percentiles of R\&D intensity distribution as \textit{R\&D-intensive}, and firms in the bottom 75 percentiles of R\&D intensity distribution as \textit{non-R\&D-intensive}. I use two measures to define R\&D intensity. The first measure, R\&D expenditure scaled by revenue, is commonly used in the literature \citep{boler2015technology,griliches2007r}. For the second measure, I leverage detailed firm-level data, specifically the total wages and salaries paid to R\&D workers. Using this variable, I define a novel measure of R\&D intensity as R\&D wages and salaries scaled by total payroll. Since I cannot distinguish R\&D workers from non-R\&D workers in my data, the share of wages and salaries that goes to R\&D workers is a crude proxy of number of R\&D workers at the firm.
 
@@ -175,30 +175,30 @@ If the extensive margin is significant, one would expect to see a substantial po
 R\&D tax credits differs from other government supports such as loans and grants in firms' leeway to choose and fund projects. So, there will be significant heterogeneity among firms in take-up. Not all eligible firms take advantage of the policy, and this is important for several reasons. First, some firms may lack the inventive capacity—such as laboratory equipment, administrative expertise, or the knowledge base—to invest in R\&D activities. For instance, \citet{agrawal2020tax} find that firms with initial investments in R\&D capital respond more strongly to R\&D tax credits. Similarly, \citet{dechezlepretre2023tax} show that the impact of R\&D tax credits is concentrated in firms with prior R\&D expenditures, previous patents, or those in high-patenting industries. This suggests that firms with lower R\&D fixed costs or R\&D-intensive production functions are more likely to respond to tax credit eligibility. Second, unlike direct subsidies such as grants, tax credits do not create an immediate cash windfall. Eligible firms must first invest in R\&D activities and then receive the refund or credit later. Additionally, and particularly relevant for SRED tax credits, firms must submit substantial evidence to support their R\&D claims.\footnote{In an interview, Tobi L\"{u}tke, CEO of Shopify, remarked that firms must submit "an ungodly burden of documentation," which discourages R\&D claims. Anecdotal evidence also suggests that smaller firms often outsource tax credit claims to consulting companies, which must be paid upfront, further reducing the potential tax credits accrued to firms.} Indeed, I find significant heterogeneity in firms' responses to eligibility for tax credits. \footnote{ In Appendix A!!! I examine the effects of R\&D tax credits on both R\&D and non-R\&D firms. I show that the increase in R\&D expenditure primarily stems from the intensive margins, while the extensive margin remains unchanged. Accordingly, these findings indicate that R\&D tax credits do not encourage non-R\&D firms to transition into R\&D firms.}
 
 
-Table \ref{takeup} presents the RK estimate results separately for R\&D-intensive firms and non-R\&D-intensive firms, based on two measures of R\&D intensity prior to the treatment. Columns (1) and (5) show that R\&D-intensive firms—those in the top 25 percentiles of R\&D intensity—respond to R\&D tax credits by increasing their R\&D expenditures, while firms in the bottom 75th percentile do not. Columns (2) and (6) show that most of the impact stems from increases in R\&D wages and salaries rather than changes in R\&D capital, materials, or outsourcing contracts. Columns (3) and (7) show that the average wages at R\&D-intensive firms increases significantly, whereas the change in average wages at other treated firms is small and statistically insignificant. In elasticity terms, a 10 percent increase in EL translate into 17 percent increase in annual average wage at firm level. Columns (4) and (8) reports the similar results where the outcome variable is log of average wages.
+Table \ref{ch1_takeup} presents the RK estimate results separately for R\&D-intensive firms and non-R\&D-intensive firms, based on two measures of R\&D intensity prior to the treatment. Columns (1) and (5) show that R\&D-intensive firms—those in the top 25 percentiles of R\&D intensity—respond to R\&D tax credits by increasing their R\&D expenditures, while firms in the bottom 75th percentile do not. Columns (2) and (6) show that most of the impact stems from increases in R\&D wages and salaries rather than changes in R\&D capital, materials, or outsourcing contracts. Columns (3) and (7) show that the average wages at R\&D-intensive firms increases significantly, whereas the change in average wages at other treated firms is small and statistically insignificant. In elasticity terms, a 10 percent increase in EL translate into 17 percent increase in annual average wage at firm level. Columns (4) and (8) reports the similar results where the outcome variable is log of average wages.
 
 The concurrent increase in R\&D expenditure and average wages aligns with the literature on the role of firms in wage inequality. Similarly, \citet{aghion2017innovation} find that R\&D-intensive firms pay higher wages on average. Additionally, \citet{van1996creation} shows that innovative firms pay higher wages, driven by sharing in the rents generated by innovation.
 
-\textbf{Profitability and Growth.} Table \ref{growth} presents the RK estimate results separately for R\&D-intensive firms and non-R\&D-intensive firms. Columns (1) and (4) show that R\&D-intensive firms experience a large and statistically significant increase in profitability. While non-R\&D-intensive firms also see a statistically significant increase in profitability (Column(1) only), the magnitude is much smaller than R\&D-intensive firms. Columns (2) and (5) reveal that R\&D-intensive firms also experience a large and statistically significant increase in their total factor productivity -- which I describe its estimation in Appendix \hyperlink{tfp}{A.1}. The results for non-R\&D-intensive firms are much smaller than those of R\&D-intensive firms but less precisely estimated. Finally, R\&D-intensive firms experience a substantial increase in their size based on employment (Columns (3) and (7)) and revenue (Columns (4) and (8)) relative to non-R\&D-intensive firms.  Using the standard errors of estimates in Columns (3) and (4), the 95 percent confidence interval centered on zero excludes elasticities above 0.079 percent for employment, and 0.018 for revenue for non-R\&D-intensive firms.
+\textbf{Profitability and Growth.} Table \ref{ch1_growth} presents the RK estimate results separately for R\&D-intensive firms and non-R\&D-intensive firms. Columns (1) and (4) show that R\&D-intensive firms experience a large and statistically significant increase in profitability. While non-R\&D-intensive firms also see a statistically significant increase in profitability (Column(1) only), the magnitude is much smaller than R\&D-intensive firms. Columns (2) and (5) reveal that R\&D-intensive firms also experience a large and statistically significant increase in their total factor productivity -- which I describe its estimation in Appendix \hyperlink{tfp}{A.1}. The results for non-R\&D-intensive firms are much smaller than those of R\&D-intensive firms but less precisely estimated. Finally, R\&D-intensive firms experience a substantial increase in their size based on employment (Columns (3) and (7)) and revenue (Columns (4) and (8)) relative to non-R\&D-intensive firms.  Using the standard errors of estimates in Columns (3) and (4), the 95 percent confidence interval centered on zero excludes elasticities above 0.079 percent for employment, and 0.018 for revenue for non-R\&D-intensive firms.
 
 The evidence suggest that the increase in R\&D expenditures leads to an increase in firm-level productivity and profitability which leads to increase in the average wage. This is consistent with the literature on productivity dispersion and wage inequality \citep{faggio2010evolution}, where the widening gap in between-firm productivity explains a substantial part of the wage inequality. But this finding is potentially driven by the change in worker composition, in particular, changes in the degree to which different groups of workers are assigned to different firms \citep{card2018firms}. Next, I explore whether the increase in average wages is driven by changes in worker composition or changes in worker compensation.
 
-\textbf{Worker Composition.} Table \ref{composition} presents the RK estimates for changes in worker composition separately for R\&D-intensive firms and non-R\&D-intensive firms. The results suggest that neither the share of female employees nor the share of high-skill workers, as defined in Section \ref{data}, shows a meaningful change. The findings on average age are less conclusive. While the signs of the estimates in Columns (2) and (7) are opposite, in both cases the impact is economically and statistically insignificant. Taken together, these results do not provide evidence of a change in worker composition.
+\textbf{Worker Composition.} Table \ref{ch1_composition} presents the RK estimates for changes in worker composition separately for R\&D-intensive firms and non-R\&D-intensive firms. The results suggest that neither the share of female employees nor the share of high-skill workers, as defined in Section \ref{ch1_data}, shows a meaningful change. The findings on average age are less conclusive. While the signs of the estimates in Columns (2) and (7) are opposite, in both cases the impact is economically and statistically insignificant. Taken together, these results do not provide evidence of a change in worker composition.
 
-Furthermore, I investigate whether the composition of entrant workers and movers changes after the treatment. Column (3) and (9) show that the entrant workers' average wage, a year prior to entry, at R\&D-intensive firms is not statistically different than that of entrant workers at non-R\&D intensive firms. Columns (4) and (9) show that the movers' average wage, a year prior to separation from R\&D-intensive firms, is also not statistically different than that of movers from non-R\&D-intensive firms. Despite the insignificance of estimates, the results on changes in worker composition, specially for entrants, is less than convincing since the coefficient estimates are quite large and comparable with estimated impact on average wages in Table \ref{growth}.
+Furthermore, I investigate whether the composition of entrant workers and movers changes after the treatment. Column (3) and (9) show that the entrant workers' average wage, a year prior to entry, at R\&D-intensive firms is not statistically different than that of entrant workers at non-R\&D intensive firms. Columns (4) and (9) show that the movers' average wage, a year prior to separation from R\&D-intensive firms, is also not statistically different than that of movers from non-R\&D-intensive firms. Despite the insignificance of estimates, the results on changes in worker composition, specially for entrants, is less than convincing since the coefficient estimates are quite large and comparable with estimated impact on average wages in Table \ref{ch1_growth}.
 
-\textbf{Entry Rate and Separation Rate.}  The size and imprecision of the estimates may be due to (i) mean reversion, or (ii) the small number of entrants at the firms after the treatment. Mean reversion may be likely since the average earnings of entrants a year prior to the entry is significantly lower than average wage at the firm (16k vs. 46.9k). So, the large estimate might just capture the reversion of entrants wage to its mean. To address the lack of precision, following \citet{carbonnier2022benefits}, I use the share of entrant and the share of movers as dependent variables in Table \ref{flow}. Column (1) and (3) show that the share of entrants does not change for neither R\&D-intensive nor non-R\&D-intensive firms. On the other hand, the share workers separating from the firms decrease by 1.2 - 1.8 percent (5 - 8 percent). While the share of workers separating from non-R\&D-intensive firms does not changes relative to the control group.
+\textbf{Entry Rate and Separation Rate.}  The size and imprecision of the estimates may be due to (i) mean reversion, or (ii) the small number of entrants at the firms after the treatment. Mean reversion may be likely since the average earnings of entrants a year prior to the entry is significantly lower than average wage at the firm (16k vs. 46.9k). So, the large estimate might just capture the reversion of entrants wage to its mean. To address the lack of precision, following \citet{carbonnier2022benefits}, I use the share of entrant and the share of movers as dependent variables in Table \ref{ch1_flow}. Column (1) and (3) show that the share of entrants does not change for neither R\&D-intensive nor non-R\&D-intensive firms. On the other hand, the share workers separating from the firms decrease by 1.2 - 1.8 percent (5 - 8 percent). While the share of workers separating from non-R\&D-intensive firms does not changes relative to the control group.
 
 Motivated by the increase in R\&D expenditure, total factor productivity, profitability, and average wages, and the decrease in turnover rate at the firm-level, the rest of the paper focuses on R\&D-intensive firms to investigate how changes in R\&D expenditures affect within-firm wage inequality.
 
 \subsection{Worker-Level Earnings and Job Transition}
 
-To control for potential changes in worker composition, I focus on incumbent workers with at least one year of tenure at their (R\&D-intensive) firms.\footnote{I report the results based on `R\&D expenditure scaled by revenue' as the measure of R\&D intensity. The results are qualitatively and quantitatively similar with the second measure of intensity.} Table \ref{worker_baseline} presents the RK estimate results corresponding to Equation \ref{equ:static_rkd_w}). Columns (1) to (3) report the estimates for the impact of tax credits on the log of average earnings of all incumbent workers across various post-treatment windows, with controls for the lagged dependent variable. Column (4) reports the estimates for the log of average earnings of incumbent workers during their time at the firm. On average, treated incumbent workers experience a 1.1 log point increase in earnings relative to control workers. In elasticity terms, a 10 percent increase in EL leads to a 0.7 percent increase in annual earnings. Point estimates are similar for stayers and across post-treatment windows. Column (5) reports the estimates for the log of average earnings of workers who move from the firms. These movers do not experience any change in their annual earnings relative to control workers. The results are consistent with the rent-sharing framework, where incumbent workers benefit from increased R\&D expenditure at the firm level. In Section \ref{mechanism}, I explore potential drivers behind the changes in incumbent workers' earnings.
+To control for potential changes in worker composition, I focus on incumbent workers with at least one year of tenure at their (R\&D-intensive) firms.\footnote{I report the results based on `R\&D expenditure scaled by revenue' as the measure of R\&D intensity. The results are qualitatively and quantitatively similar with the second measure of intensity.} Table \ref{ch1_worker_baseline} presents the RK estimate results corresponding to Equation \ref{ch1_equ:static_rkd_w}). Columns (1) to (3) report the estimates for the impact of tax credits on the log of average earnings of all incumbent workers across various post-treatment windows, with controls for the lagged dependent variable. Column (4) reports the estimates for the log of average earnings of incumbent workers during their time at the firm. On average, treated incumbent workers experience a 1.1 log point increase in earnings relative to control workers. In elasticity terms, a 10 percent increase in EL leads to a 0.7 percent increase in annual earnings. Point estimates are similar for stayers and across post-treatment windows. Column (5) reports the estimates for the log of average earnings of workers who move from the firms. These movers do not experience any change in their annual earnings relative to control workers. The results are consistent with the rent-sharing framework, where incumbent workers benefit from increased R\&D expenditure at the firm level. In Section \ref{ch1_mechanism}, I explore potential drivers behind the changes in incumbent workers' earnings.
 
 \subsection{Robustness and Internal Validity}
-I conduct several robustness checks to strengthen the internal validity of the results. First, I estimate the impact of tax credits on average R\&D expenditure over a 5-year window after the treatment, using a wider range of bandwidths around the kink point. Figure \ref{bandwidth} displays the coefficients and their 95 percent confidence intervals estimated from Equation \ref{equ:static_rkd}. All coefficients are comparable in magnitude and significance to those in the baseline sample in Table \ref{baseline}. Second, in the baseline analysis, I use a level-level specification following \citet{dechezlepretre2023tax}. Log transformation of R\&D expenditure can attenuate the results towards zero for two reason: (i) the identification comes from the kinked relationship of lagged taxable income and the EL. The log transformation may artificially over-smooth the distribution of the outcome around the kink, hence, attenuate the results towards zero, and (ii) R\&D expenditure has a right-skewed distribution -- where for many observations R\&D expenditure is zero. A log-linear specification may produce biased estimates \citep{agrawal2020tax}. Table \ref{loglinear} reports the estimates for two alternative specification. Columns (1) to (3) uses a log transformation, $log($R\&D Exp $+ 1)$, and Columns (4) to (6) uses inverse hyperbolic sine transformation, $asinh($R\&D Exp$)$. In Columns (1) and (4), I control for lagged dependent variable and firm age. In Columns (2) and (5), I control for lagged dependent variable, firm age, and industry fixed effects. And in Columns (3) and (6), I control for lagged dependent variable, firm age, industry fixed effects, and province fixed effects. Reassuringly, the results in all specifications are still economically and statistically significant, although as expected, smaller than my baseline estimates in Table \ref{baseline}.
+I conduct several robustness checks to strengthen the internal validity of the results. First, I estimate the impact of tax credits on average R\&D expenditure over a 5-year window after the treatment, using a wider range of bandwidths around the kink point. Figure \ref{ch1_bandwidth} displays the coefficients and their 95 percent confidence intervals estimated from Equation \ref{ch1_equ:static_rkd}. All coefficients are comparable in magnitude and significance to those in the baseline sample in Table \ref{ch1_baseline}. Second, in the baseline analysis, I use a level-level specification following \citet{dechezlepretre2023tax}. Log transformation of R\&D expenditure can attenuate the results towards zero for two reason: (i) the identification comes from the kinked relationship of lagged taxable income and the EL. The log transformation may artificially over-smooth the distribution of the outcome around the kink, hence, attenuate the results towards zero, and (ii) R\&D expenditure has a right-skewed distribution -- where for many observations R\&D expenditure is zero. A log-linear specification may produce biased estimates \citep{agrawal2020tax}. !!! Table \ref{ch1_loglinear} reports the estimates for two alternative specification. Columns (1) to (3) uses a log transformation, $log($R\&D Exp $+ 1)$, and Columns (4) to (6) uses inverse hyperbolic sine transformation, $asinh($R\&D Exp$)$. In Columns (1) and (4), I control for lagged dependent variable and firm age. In Columns (2) and (5), I control for lagged dependent variable, firm age, and industry fixed effects. And in Columns (3) and (6), I control for lagged dependent variable, firm age, industry fixed effects, and province fixed effects. Reassuringly, the results in all specifications are still economically and statistically significant, although as expected, smaller than my baseline estimates in Table \ref{ch1_baseline}.
 
-Third, I address the issue of potential functional dependence between the running variable and the outcome. In practice, the relationship between these variables could either exhibit a kink or follow a quadratic pattern. As a result, RKD estimates may capture this functional dependence between $z_j$ and $y_j$ rather than the actual effect of $EL_j$ on $y_j$. To address this issue, I run a regression similar to Equation \ref{equ:static_rkd} for a wider selection placebo kink points. The placebo kink point selection ranges from -\$100k to \$100k with \$10k steps. Figure \ref{false_kink} shows the estimates for these regressions. The figures show that the relationship between the R\&D expenditure and the EL quickly disappears as the placebo kink points get further from the true kink point. This suggest that the relationship between the running variable and the outcome is unlikely driven by their functional dependence.
+Third, I address the issue of potential functional dependence between the running variable and the outcome. In practice, the relationship between these variables could either exhibit a kink or follow a quadratic pattern. As a result, RKD estimates may capture this functional dependence between $z_j$ and $y_j$ rather than the actual effect of $EL_j$ on $y_j$. To address this issue, I run a regression similar to Equation \ref{ch1_equ:static_rkd} for a wider selection placebo kink points. The placebo kink point selection ranges from -\$100k to \$100k with \$10k steps. Figure \ref{ch1_false_kink} shows the estimates for these regressions. The figures show that the relationship between the R\&D expenditure and the EL quickly disappears as the placebo kink points get further from the true kink point. This suggest that the relationship between the running variable and the outcome is unlikely driven by their functional dependence.
 
 %%%%%%%%%%%%%%%%%%%%%%%%
 %					   %			
@@ -206,7 +206,7 @@ Third, I address the issue of potential functional dependence between the runnin
 % 					   %
 %%%%%%%%%%%%%%%%%%%%%%%%	
 \section{Within-Firm Wage Inequality} 
-\label{mechanism}
+\label{ch1_mechanism}
 
 Results so far show, on average, incumbent workers benefited from increased R\&D expenditures induced by the tax credits. This section explores how the increase in R\&D expenditures affects within-firm wage inequality. I investigate how the impact on workers varies across skills, tenure, within-firm wage distribution, and age.
 
@@ -216,20 +216,20 @@ A growing body of evidence shows significant heterogeneity in the pass-through o
 
 A key limitation of this study, in contrast to works like \citet{kline2019profits, carbonnier2022benefits}, is the need for more data on workers' specific occupations, making it impossible to differentiate between R\&D and non-R\&D workers. To address this, I rely on proxies for worker skills and job complexity to analyze how increases in R\&D expenditures affect earnings heterogeneity.
 
-\textbf{Workers Fixed Effects.} How does an increase in firms' R\&D expenditure impact workers' earnings based on their skill levels? I use worker fixed effects, as estimated in Section \ref{data}, to proxy for skill. Table \ref{wpe_4} presents estimates for incumbent workers and stayers, distinguishing between high-skill and low-skill workers. The results show that low-skill workers experience no significant changes in either their annual earnings or retention rates. However, high-skill workers at treated firms see a 1.6 log points increase in annual earnings and a 0.7 percentage point rise in retention rate compared to control workers with similar skill levels. In terms of elasticity, a 10 percent increase in EL leads to a 1 percent rise in annual earnings and a 0.4 percent increase in the retention rate. These findings suggest that high-skill workers benefit most from increased firm rents, supporting the rent-sharing framework.
+\textbf{Workers Fixed Effects.} How does an increase in firms' R\&D expenditure impact workers' earnings based on their skill levels? I use worker fixed effects, as estimated in Section \ref{ch1_data}, to proxy for skill. Table \ref{ch1_wpe_4} presents estimates for incumbent workers and stayers, distinguishing between high-skill and low-skill workers. The results show that low-skill workers experience no significant changes in either their annual earnings or retention rates. However, high-skill workers at treated firms see a 1.6 log points increase in annual earnings and a 0.7 percentage point rise in retention rate compared to control workers with similar skill levels. In terms of elasticity, a 10 percent increase in EL leads to a 1 percent rise in annual earnings and a 0.4 percent increase in the retention rate. These findings suggest that high-skill workers benefit most from increased firm rents, supporting the rent-sharing framework.
 
-\textbf{Within-Firm Earnings Distribution.} Another way to approximate workers' skill is by using the within-firm earnings distribution, which serves as a rough indicator of job complexity and the worker's value to the firm. Table \ref{wage_4} provides estimates for incumbent workers and stayers, broken down by quartiles of the within-firm earnings distribution. The results show that workers in the bottom half of the distribution experience no significant changes in their annual earnings or retention rates. However, workers in the top half of the distribution at treated firms see a 1.6 to 1.7 log point increase in their annual earnings. In terms of elasticity, a 10 percent increase in EL results in a 1.1 percent increase in annual earnings.
+\textbf{Within-Firm Earnings Distribution.} Another way to approximate workers' skill is by using the within-firm earnings distribution, which serves as a rough indicator of job complexity and the worker's value to the firm. Table \ref{ch1_wage_4} provides estimates for incumbent workers and stayers, broken down by quartiles of the within-firm earnings distribution. The results show that workers in the bottom half of the distribution experience no significant changes in their annual earnings or retention rates. However, workers in the top half of the distribution at treated firms see a 1.6 to 1.7 log point increase in their annual earnings. In terms of elasticity, a 10 percent increase in EL results in a 1.1 percent increase in annual earnings.
 
 \subsection{General Experience and Firm-Specific Experience}
 
-\textbf{Tenure.} Returns to tenure arise for several reasons, including firm-specific human capital \citep{topel1991specific}, hiring costs \citep{oi1962labor}, implicit employee financing \citep{guiso2013credit, howell2023cash}, and rent-sharing \citep{card2014rent}. Table \ref{tenure_4y} presents estimates for incumbent workers and stayers, separating high-tenure workers (those with more than 4 years at the firm) from low-tenure workers (those with 3 years or less). The results show no significant changes in the annual earnings of low-tenure workers, while high-tenure workers at treated firms experience a 1.8 to 2 log point increase in their annual earnings compared to control workers with similar tenure. In terms of elasticity, a 10 percent increase in EL leads to a 1.2 to 1.3 percent rise in annual earnings. Although low-tenure workers have a slightly higher retention rate than high-tenure workers, the difference is small and statistically insignificant.
+\textbf{Tenure.} Returns to tenure arise for several reasons, including firm-specific human capital \citep{topel1991specific}, hiring costs \citep{oi1962labor}, implicit employee financing \citep{guiso2013credit, howell2023cash}, and rent-sharing \citep{card2014rent}. Table \ref{ch1_tenure_4y} presents estimates for incumbent workers and stayers, separating high-tenure workers (those with more than 4 years at the firm) from low-tenure workers (those with 3 years or less). The results show no significant changes in the annual earnings of low-tenure workers, while high-tenure workers at treated firms experience a 1.8 to 2 log point increase in their annual earnings compared to control workers with similar tenure. In terms of elasticity, a 10 percent increase in EL leads to a 1.2 to 1.3 percent rise in annual earnings. Although low-tenure workers have a slightly higher retention rate than high-tenure workers, the difference is small and statistically insignificant.
 
-\textbf{Age.} Prior studies have found that firm-level shocks can have varying effects on workers' earnings depending on their age \citep{saez2019payroll}. Table \ref{worker_age} reports the estimates for incumbent workers and stayers, broken down by different age groups. In contrast to \citet{saez2019payroll}, I find that the largest impact is on workers in their 40s and 50s, with little to no effect on those under 40. In terms of elasticity, a 10 percent increase in EL leads to a 1.2 to 1.9 percent rise in annual earnings. These results align with the rent-sharing framework, suggesting that older workers (with more general knowledge) and high-tenure workers (with greater firm-specific knowledge) gain the most from an increase in firm rents—in this case, induced by R\&D tax credits.
+\textbf{Age.} Prior studies have found that firm-level shocks can have varying effects on workers' earnings depending on their age \citep{saez2019payroll}. Table \ref{ch1_worker_age} reports the estimates for incumbent workers and stayers, broken down by different age groups. In contrast to \citet{saez2019payroll}, I find that the largest impact is on workers in their 40s and 50s, with little to no effect on those under 40. In terms of elasticity, a 10 percent increase in EL leads to a 1.2 to 1.9 percent rise in annual earnings. These results align with the rent-sharing framework, suggesting that older workers (with more general knowledge) and high-tenure workers (with greater firm-specific knowledge) gain the most from an increase in firm rents—in this case, induced by R\&D tax credits.
 
 Overall, the results indicate that the rents generated by R\&D tax credits at R\&D-intensive firms disproportionately benefit high-skill workers—measured by worker fixed effects or within-firm earnings distribution—along with older workers and those with longer tenure at their firms. My results are complement to \citet{boler2015technology,lindner2022firm}, in that, they show that innovation increases firms' relative demand for skill. However, I do not find evidence of change in worker composition at firm-level. This is consistent with theoretical framework of \citet{caselli1999technological} that show the adoption rate of new technologies depends on workers'skill (in my context R\&D intensity). The difference in adoption rate predicts the increased wage dispersion between (and within) firms, as well as, increased productivity, but no change in sorting of workers among firms.
 
 \section{Tax-Adjusted Price Elasticity} 
-\label{taxpriceelasticity}
+\label{ch1_taxpriceelasticity}
 
 To evaluate the tax credit, I calculate the implied R\&D elasticity with respect to tax-adjusted user cost of R\&D \citep{hall1967tax, dechezlepretre2023tax, agrawal2020tax}. The elasticity is calculated by the following formula:
 
@@ -239,7 +239,7 @@ $$	\eta_{R\&D, uc} = \frac{\Delta RD}{\Delta uc}.\frac{\bar{uc}}{\bar{RD}} $$
 
 $$	\eta_{RD, uc} = \frac{\frac{\Delta RD}{\Delta EL}}{\frac{\Delta uc}{\Delta EL}}.\frac{\bar{uc}}{\bar{RD}} $$
 
-\noindent where $\frac{\Delta RD}{\Delta EL}$ is the change in R\&D expenditure with respect to the EL, as estimated in Equation \ref{equ:static_rkd}, $\frac{\Delta uc}{\Delta EL}$ is the change in tax-adjusted user cost of R\&D with respect to the EL, $\bar{RD}$ is the average R\&D expenditure, and $\bar{uc}$ is the average tax-adjusted user cost of R\&D.
+\noindent where $\frac{\Delta RD}{\Delta EL}$ is the change in R\&D expenditure with respect to the EL, as estimated in Equation \ref{ch1_equ:static_rkd}, $\frac{\Delta uc}{\Delta EL}$ is the change in tax-adjusted user cost of R\&D with respect to the EL, $\bar{RD}$ is the average R\&D expenditure, and $\bar{uc}$ is the average tax-adjusted user cost of R\&D.
 
 \textbf{Change in tax-adjusted user cost with respect to the EL, $\frac{\Delta uc}{\Delta EL}$.}  I use \citet{hall1967tax} formula for the steady-state tax-adjusted user cost of R\&D:
 
@@ -282,10 +282,10 @@ Now, the elasticity of R\&D expenditure with respect to tax-adjusted user of R\&
 
 $$	\eta_{R\&D, uc} = \frac{\frac{\Delta RD}{\Delta EL}}{\frac{\Delta uc}{\Delta EL}}.\frac{\bar{RD}}{\bar{uc}}  = \frac{\hat{\theta} \times 0.7525(r + \delta)}{-0.1075( r + \delta) \times \bar{RD} }$$
 
-Using the baseline estimates and average R\&D expenditure from Table \ref{baseline}, I compute $\eta_{R\&D, uc} = 2.50$. This elasticity suggests a significant crowd-in effect of R\&D tax credits. Since the extensive margin is small in the baseline sample, if I focus on R\&D-intensive firms, assuming similar distribution around the EL, the implied elasticity is 0.36 which suggests the tax credit might be subsidizing firms that would have invested in R\&D even in the absence of the tax credits.
+Using the baseline estimates and average R\&D expenditure from Table \ref{ch1_baseline}, I compute $\eta_{R\&D, uc} = 2.50$. This elasticity suggests a significant crowd-in effect of R\&D tax credits. Since the extensive margin is small in the baseline sample, if I focus on R\&D-intensive firms, assuming similar distribution around the EL, the implied elasticity is 0.36 which suggests the tax credit might be subsidizing firms that would have invested in R\&D even in the absence of the tax credits.
 
 \section{Conclusion} 
-\label{conclusion}
+\label{ch1_conclusion}
 
 This paper contributes to the understanding of how R\&D tax credits influence wage inequality among innovative firms. The findings demonstrate that while R\&D tax credits increase R\&D expenditures, productivity, and wages, they also exacerbate wage inequality both between and within firms. Between-firm wage inequality is driven by the stronger response of R\&D-intensive firms to the tax credits, allowing these firms to widen the productivity and wage premium gap over less R\&D-intensive firms. Within-firm wage inequality is amplified by rent-sharing mechanisms, where high-skill, long-tenured, and older workers capture most of the wage gains, while low-skill workers experience little to no benefit.
 
@@ -298,321 +298,6 @@ Similar to findings by \citet{faggio2010evolution}, the tax credits in this stud
 The study emphasizes the need for policymakers to consider the heterogeneous effects of innovation policies like R\&D tax credits. While these policies successfully stimulate innovation and economic growth, they also have unintended consequences on wage inequality, disproportionately benefiting workers at the top of the wage distribution. Addressing these disparities may require complementary policies that specifically target low-skill workers or less R\&D-intensive firms, ensuring that the benefits of innovation are more equitably distributed.
 
 Future work could also examine additional mechanisms, such as worker mobility or the role of complementarities between firm-level and worker-level characteristics, to deepen our understanding of how innovation policies shape labor market outcomes. Expanding the analysis to other countries or tax regimes would provide valuable insights into the generalizability of these findings across different economic contexts.
-
-%%%%%%%%%%%%%%
-%			 %			
-% 	FIGURES  %
-% 			 %
-%%%%%%%%%%%%%%
-%% el_general %
-%\begin{figure}
-%	\caption{Expenditure Limit Schedule}	
-%	\centering
-%	\includegraphics{../../../SRED/output/figures/EL_figures/el_general.pdf}
-%	\label{el_general}
-%	\begin{flushleft}
-%		\footnotesize{\textit{Notes}: This graph shows the general SRED tax credit schedule. All CCPC firms are eligible for 35 percent refundable tax credits up to a threshold called Expenditure Limit -- the black solid line -- which is a function of lagged taxable income. If a firm's R\&D expenditure exceed the Expenditure Limit, its marginal tax credit rate drops to 20 percent and the tax credits will be nonrefundable. $EL^{max}_{t}$ is maximum expenditure limit, $z^{top*}_{t}$ is start of phase-out threshold, and $z^{bottom*}_{t}$. is end of phase-out threshold.}
-%	\end{flushleft}	
-%\end{figure}
-%% N_binscatter %
-%\begin{figure}
-%	\centering
-%	\caption{McCrary Test For Manipulation at the Kink}	
-%	\label{N_binscatter}
-%	\includegraphics{../../../SRED/output/figures/stats/N_binscatter.pdf}
-%	\begin{flushleft}
-%		\footnotesize{\textit{Notes}: This figure reports the McCrary test for discontinuity in distribution of lagged taxable income at the normalized kink point. Estimation sample includes CCPC firms with lagged taxable income within \$200k of the kink point. Section \ref{empirical} describe the sample selection criteria. }
-%	\end{flushleft}
-%\end{figure}
-%% avg_sred_binscatter %
-%\begin{figure}
-%	\centering
-%	\caption{Kink in Average SRED Expenditure}
-%	\label{avg_sred_binscatter}
-%	\includegraphics{../../../SRED/output/figures/stats/avg_sred_binscatter.pdf} 
-%	\begin{flushleft}
-%		\footnotesize{\textit{Notes}: This figure reports the average R\&D expenditure for firms within each \$10k bins around the kink point. I pooled the data from all kink across 2002-2019 period. Section \ref{empirical} describe the sample selection criteria. }
-%	\end{flushleft}	
-%\end{figure}
-%% bandwidth %
-%\begin{figure}
-%	\centering
-%	\caption{Tax Credits Impact by Bandwidth}
-%	\label{bandwidth}
-%	\includegraphics{../../../SRED/output/figures/stats/bandwidth.pdf} 
-%	\begin{flushleft}
-%		\footnotesize{\textit{Notes}: This figures plots the regression kink estimates corresponding to Equation \ref{equ:static_rkd} using a wider selection of bandwidth around the kink point. The outcome variable is R\&D expenditure. The bandwidth selection is ranging from \$40k to \$100k with \$5k steps. The red dash line shows the baseline estimate based on \$67,600 bandwidth, which suggested by \cite{calonico2014robust}' method.}
-%	\end{flushleft}	
-%\end{figure}
-%
-%\begin{figure}
-%	\centering
-%	\caption{Placebo Kink Point}
-%	\label{false_kink}
-%	\includegraphics{../../../SRED/output/figures/stats/false_kink.pdf} 
-%	\begin{flushleft}
-%		\footnotesize{\textit{Notes}: This figures plots the regression kink estimates corresponding to Equation \ref{equ:static_rkd} for a wide selection of placebo kink points. The placebo kink point selection is ranging from -\$100k to \$100k with \$10k steps. The true kink point is at 0 after normalization. The red dash line shows the baseline estimate for this kink point. The figure show that the relationship between R\&D expenditure and the EL (and lagged taxable income) quickly disappears as the placebo kink point gets further from 0.}
-%		
-%	\end{flushleft}	
-%\end{figure}
-%\clearpage
-%%%%%%%%%%%%%%
-%			 %			
-% 	TABLES 	 %
-% 			 %
-%%%%%%%%%%%%%%
-% firm_summary_stat %
-%\begin{table}[h!]
-%	\centering
-%	\caption{Descriptive Statistics on Firms}
-%	\label{firm_summary_stat}
-%	\begin{threeparttable}
-%		\resizebox{0.85\width}{!}{
-%			\begin{tabular}{l*{6}{c}}
-%				\input{../../../SRED/output/tables/stats/firm_summary_stats}
-%			\end{tabular}
-%		}
-%		\begin{flushleft}
-%			\footnotesize {\textit{Notes}:This table reports descriptive statistics on the firm sample, measured one year prior to the treatment. Panel A reports firm characteristics such as R\&D expenditure, share of R\&D wages out of total payroll, employment, investment, average wages, leverage ratio, retained earnings scaled by total assets, and firm age. Columns (1) and (3) report these statistics, respectively, for all treated firms and for treated R\&D-intensive firms, based on R\&D expenditure scaled by revenue. See section \ref{results} for more details. Column (2) and (4) report these statistics for their respective control firms. Panel B reports the distribution of firms in the matched sample across 2-digit NAICS sectors. Other sectors include (1) Agriculture, forestry, and fishing, (2) Real estate and rental and leasing, (3) Arts, entertainment and recreation, (4) Accommodation and food services, (5) retail trades, (6) Other services, and (9) Public administration. }
-%		\end{flushleft}
-%	\end{threeparttable}
-%\end{table}
-%\clearpage
-%% worker_summary_stats%
-%\begin{table}[h!]
-%	\centering
-%	\caption{Descriptive Statistics on Workers}
-%	\label{worker_summary_stats}
-%	\begin{threeparttable}
-%		\resizebox{0.85\width}{!}{
-%			\begin{tabular}{l*{6}{c}}
-%				\hline\hline
-%				\input{../../../SRED/output/tables/stats/worker_summary_stats}
-%				\hline \hline
-%			\end{tabular}
-%		}
-%		\begin{flushleft}
-%			\footnotesize {\textit{Notes}:This table reports descriptive statistics on the worker sample, measured one year prior to the treatment. Panel A reports worker characteristics such as worker earnings, age, gender, and tenure at the firm. Columns (1) and (3) report these statistics, respectively, for workers at all treated firms and for workers at treated R\&D-intensive firms, based on R\&D expenditure scaled by revenue. See section \ref{results} for more details. Column (2) and (4) report these statistics for their respective control workers. Panel B reports the distribution of firms in the matched sample across 2-digit NAICS sectors. Other sectors include (1) Agriculture, forestry, and fishing, (2) Real estate and rental and leasing, (3) Arts, entertainment and recreation, (4) Accommodation and food services, (5) retail trades, (6) Other services, and (9) Public administration. }
-%		\end{flushleft}
-%	\end{threeparttable}
-%\end{table}
-%\clearpage
-%% baseline %
-%\begin{table}[h!]
-%	\centering
-%	\caption{Tax Credits Impact on R\&D Expenditure}
-%	\label{baseline}
-%	\begin{threeparttable}
-%		\resizebox{0.85\width}{!}{
-%			\begin{tabular}{l*{8}{c}}
-%				\hline\hline
-%				\input{../../../SRED/output/tables/firm/baseline}
-%				\hline \hline
-%			\end{tabular}
-%		}
-%		\begin{flushleft}
-%			\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{equ:static_rkd}. Baseline sample includes R\&D firms with lagged taxable income within \$67,600 of the kink. The running variable is the lagged taxable income. In Columns (1) to (3) controls include (i) lagged dependent variable, and (ii) firm age. In Column (4), controls include (i) lagged dependent variable, (ii) firm age, and (iii) industry fixed effects. In Column (5), controls include (i) lagged dependent variable, (ii) firm age, (iii) industry fixed effects, and (iv) province fixed effects.  Standard errors are clustered by firm.}
-%		\end{flushleft}
-%	\end{threeparttable}
-%\end{table}
-%\clearpage
-%% takeup %
-%\begin{landscape}
-%	\begin{table}[h!]
-%		\centering
-%		\caption{R\&D Expenditures and Wages}
-%		\label{takeup}
-%		\begin{threeparttable}
-%			\resizebox{0.85\width}{!}{
-%				\begin{tabular}{l*{8}{c}}
-%					\hline\hline
-%					\input{../../../SRED/output/tables/firm/takeup}
-%					\hline \hline
-%				\end{tabular}
-%			}
-%			\begin{flushleft}
-%				\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{equ:static_rkd}, separately by R\&D intensity measure. R\&D-intensive firms include R\&D firms in the top 25 percentiles of distribution, and non-R\&D-intensive firms include R\&D firms in bottom 75th percentile.	Baseline sample includes R\&D firms with lagged taxable income within \$67,600 of the kink. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable, and (ii) firm age. Standard errors are clustered by firm.}
-%			\end{flushleft}
-%		\end{threeparttable}
-%	\end{table}
-%\end{landscape}
-%\clearpage
-%% growth %
-%\begin{landscape}
-%	\begin{table}[h!]
-%		\centering
-%		\caption{Growth and Profitability}
-%		\label{growth}
-%		\begin{threeparttable}
-%			\resizebox{0.8\width}{!}{
-%				\begin{tabular}{l*{10}{c}}
-%					\hline\hline
-%					\input{../../../SRED/output/tables/firm/growth}
-%					\hline \hline
-%				\end{tabular}
-%			}
-%			\begin{flushleft}
-%				\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{equ:static_rkd}, separately by R\&D intensity measure. R\&D-intensive firms include R\&D firms in the top 25 percentiles of distribution, and non-R\&D-intensive firms include R\&D firms in bottom 75th percentile.	Baseline sample includes R\&D firms with lagged taxable income within \$67,600 of the kink. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable, and (ii) firm age. Standard errors are clustered by firm.}
-%			\end{flushleft}
-%		\end{threeparttable}
-%	\end{table}
-%\end{landscape}
-%\clearpage
-%% composition %
-%\begin{landscape}
-%	\begin{table}[h!]
-%		\centering
-%		\caption{Worker Composition}
-%		\label{composition}
-%		\begin{threeparttable}
-%			\resizebox{0.8\width}{!}{
-%				\begin{tabular}{l*{10}{c}}
-%					\hline\hline
-%					\input{../../../SRED/output/tables/firm/composition}
-%					\hline \hline
-%				\end{tabular}
-%			}
-%			\begin{flushleft}
-%				\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{equ:static_rkd}, separately by R\&D intensity measure. R\&D-intensive firms include R\&D firms in the top 25 percentiles of distribution, and non-R\&D-intensive firms include R\&D firms in bottom 75th percentile.	Baseline sample includes R\&D firms with lagged taxable income within \$67,600 of the kink. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable, and (ii) firm age. Standard errors are clustered by firm.}
-%			\end{flushleft}
-%		\end{threeparttable}
-%	\end{table}
-%\end{landscape}
-%\clearpage
-%% flow %
-%\begin{landscape}
-%	\begin{table}[h!]
-%		\centering
-%		\caption{Entry and Separation}
-%		\label{flow}
-%		\begin{threeparttable}
-%			\resizebox{0.8\width}{!}{
-%				\begin{tabular}{l*{10}{c}}
-%					\hline\hline
-%					\input{../../../SRED/output/tables/firm/flow}
-%					\hline \hline
-%				\end{tabular}
-%			}
-%			\begin{flushleft}
-%				\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{equ:static_rkd}, separately by R\&D intensity measure. R\&D-intensive firms include R\&D firms in the top 25 percentiles of distribution, and non-R\&D-intensive firms include R\&D firms in bottom 75th percentile.	Baseline sample includes R\&D firms with lagged taxable income within \$67,600 of the kink. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable, and (ii) firm age. Standard errors are clustered by firm.}
-%			\end{flushleft}
-%		\end{threeparttable}
-%	\end{table}
-%\end{landscape}
-%\clearpage
-%% worker_baseline %
-%\begin{table}[h!]
-%	\centering
-%	\caption{Tax Credits Impact on Earnings}
-%	\label{worker_baseline}
-%	\begin{threeparttable}
-%		\resizebox{0.85\width}{!}{
-%			\begin{tabular}{l*{6}{c}}
-%				\hline\hline
-%				\input{../../../SRED/output/tables/worker_sred_scl_revenue_4/worker_baseline}
-%				\hline \hline
-%			\end{tabular}
-%		}
-%		\begin{flushleft}
-%			\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{equ:static_rkd_w}, for worker at R\&D-intensive firms. Baseline sample includes workers with at one year of tenure at the firm. I drop workers with multiple jobs. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable. Standard errors are clustered by worker.}
-%		\end{flushleft}
-%	\end{threeparttable}
-%\end{table}
-%\clearpage
-%% wpe_4 %
-%\begin{table}[h!]
-%	\centering
-%	\caption{Heterogeneity based on AKM Worker Fixed Effects}
-%	\label{wpe_4}
-%	\begin{threeparttable}
-%		\resizebox{0.85\width}{!}{
-%			\begin{tabular}{l*{6}{c}}
-%				\hline\hline
-%				\input{../../../SRED/output/tables/worker_sred_scl_revenue_4/wpe_4o}
-%				\hline \hline
-%			\end{tabular}
-%		}
-%		\begin{flushleft}
-%			\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{equ:static_rkd_w}, for worker at R\&D-intensive firms. Baseline sample includes workers with at one year of tenure at the firm. I drop workers with multiple jobs. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable. Standard errors are clustered by worker.}
-%		\end{flushleft}
-%	\end{threeparttable}
-%\end{table}
-%\clearpage
-%% wage_4 %
-%\begin{table}[h!]
-%	\centering
-%	\caption{Heterogeneity based on Within-Firm Earnings Distribution}
-%	\label{wage_4}
-%	\begin{threeparttable}
-%		\resizebox{0.85\width}{!}{
-%			\begin{tabular}{l*{6}{c}}
-%				\hline\hline
-%				\input{../../../SRED/output/tables/worker_sred_scl_revenue_4/wage_4}
-%				\hline \hline
-%			\end{tabular}
-%		}
-%		\begin{flushleft}
-%			\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{equ:static_rkd_w}, for worker at R\&D-intensive firms. Baseline sample includes workers with at one year of tenure at the firm. I drop workers with multiple jobs. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable. Standard errors are clustered by worker.}
-%		\end{flushleft}
-%	\end{threeparttable}
-%\end{table}
-%\clearpage
-%% tenure_4y %
-%\begin{table}[h!]
-%	\centering
-%	\caption{Heterogeneity based on Tenure}
-%	\label{tenure_4y}
-%	\begin{threeparttable}
-%		\resizebox{0.85\width}{!}{
-%			\begin{tabular}{l*{6}{c}}
-%				\hline\hline
-%				\input{../../../SRED/output/tables/worker_sred_scl_revenue_4/tenure_4y}
-%				\hline \hline
-%			\end{tabular}
-%		}
-%		\begin{flushleft}
-%			\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{equ:static_rkd_w}, for worker at R\&D-intensive firms. Baseline sample includes workers with at one year of tenure at the firm. I drop workers with multiple jobs. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable. Standard errors are clustered by worker.}
-%		\end{flushleft}
-%	\end{threeparttable}
-%\end{table}
-%\clearpage
-%% worker_age %
-%\begin{table}[h!]
-%	\centering
-%	\caption{Heterogeneity based on Worker Age}
-%	\label{worker_age}
-%	\begin{threeparttable}
-%		\resizebox{0.85\width}{!}{
-%			\begin{tabular}{l*{6}{c}}
-%				\hline\hline
-%				\input{../../../SRED/output/tables/worker_sred_scl_revenue_4/worker_age}
-%				\hline \hline
-%			\end{tabular}
-%		}
-%		\begin{flushleft}
-%			\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{equ:static_rkd_w}, for worker at R\&D-intensive firms. Baseline sample includes workers with at one year of tenure at the firm. I drop workers with multiple jobs. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable. Standard errors are clustered by worker.}
-%		\end{flushleft}
-%	\end{threeparttable}
-%\end{table}
-%\clearpage
-%%robustness%
-%\begin{table}[h!]
-%	\centering
-%	\caption{Tax Credits Impact on R\&D Expenditure}
-%	\label{robustness}
-%	\begin{threeparttable}
-%		\resizebox{0.85\width}{!}{
-%			\begin{tabular}{l*{8}{c}}
-%				\hline\hline
-%				\input{../../../SRED/output/tables/firm/robustness}
-%				\hline \hline
-%			\end{tabular}
-%		}
-%		\begin{flushleft}
-%			\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{equ:static_rkd}. Baseline sample includes R\&D firms with lagged taxable income within \$67,600 of the kink. The running variable is the lagged taxable income. In Columns (1) to (3) controls include (i) lagged dependent variable, and (ii) firm age. In Column (4), controls include (i) lagged dependent variable, (ii) firm age, and (iii) industry fixed effects. In Column (5), controls include (i) lagged dependent variable, (ii) firm age, (iii) industry fixed effects, and (iv) province fixed effects.  Standard errors are clustered by firm.}
-%		\end{flushleft}
-%	\end{threeparttable}
-%\end{table}
 
 \endinput
 

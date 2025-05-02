@@ -196,6 +196,7 @@
 %% subfig: provides for including subfigures within a figure,
 %% and includes being able to separately reference the subfigures.
 \usepackage{subfig}
+\usepackage{multirow}
 
 %% ragged2e: provides several new new commands \Centering, \RaggedLeft,
 %% \RaggedRight and \justifying and new environments Center, FlushLeft,
@@ -239,13 +240,15 @@
      colorlinks=true,%
      linkcolor=black,%
      urlcolor=blue,%
-     citecolor=black%
+     citecolor=black,%
+     hypertexnames=false
      ]{hyperref}
 \else
   %% The following puts hyperlinks in very faint grey boxes (in pdf only).
   \usepackage[bookmarks,bookmarksnumbered,%
     pagebackref,linktocpage,%
     allbordercolors={0.8 0.8 0.8},%
+    hypertexnames=false
     ]{hyperref}
 \fi
 %% The following change how the the back-references text is typeset in a
@@ -453,6 +456,7 @@
 % Appendices
 \include{ch1_appendix}
 \include{ch2_appendix}
+\include{ch3_appendix}
 
 %    6. Appendices (including copies of all required UBC Research
 %       Ethics Board's Certificates of Approval)

@@ -8,7 +8,7 @@
 	\caption{Expenditure Limit Schedule}	
 	\centering
 	\includegraphics{../../../SRED/output/figures/EL_figures/el_general.pdf}
-	\label{el_general}
+	\label{ch1_el_general}
 	\begin{flushleft}
 		\footnotesize{\textit{Notes}: This graph shows the general SRED tax credit schedule. All CCPC firms are eligible for 35 percent refundable tax credits up to a threshold called Expenditure Limit -- the black solid line -- which is a function of lagged taxable income. If a firm's R\&D expenditure exceed the Expenditure Limit, its marginal tax credit rate drops to 20 percent and the tax credits will be nonrefundable. $EL^{max}_{t}$ is maximum expenditure limit, $z^{top*}_{t}$ is start of phase-out threshold, and $z^{bottom*}_{t}$. is end of phase-out threshold.}
 	\end{flushleft}	
@@ -17,40 +17,40 @@
 \begin{figure}
 	\centering
 	\caption{McCrary Test For Manipulation at the Kink}	
-	\label{N_binscatter}
+	\label{ch1_N_binscatter}
 	\includegraphics{../../../SRED/output/figures/stats/N_binscatter.pdf}
 	\begin{flushleft}
-		\footnotesize{\textit{Notes}: This figure reports the McCrary test for discontinuity in distribution of lagged taxable income at the normalized kink point. Estimation sample includes CCPC firms with lagged taxable income within \$200k of the kink point. Section \ref{empirical} describe the sample selection criteria. }
+		\footnotesize{\textit{Notes}: This figure reports the McCrary test for discontinuity in distribution of lagged taxable income at the normalized kink point. Estimation sample includes CCPC firms with lagged taxable income within \$200k of the kink point. Section \ref{ch1_empirical} describe the sample selection criteria. }
 	\end{flushleft}
 \end{figure}
 % avg_sred_binscatter %
 \begin{figure}
 	\centering
 	\caption{Kink in Average SRED Expenditure}
-	\label{avg_sred_binscatter}
+	\label{ch1_avg_sred_binscatter}
 	\includegraphics{../../../SRED/output/figures/stats/avg_sred_binscatter.pdf} 
 	\begin{flushleft}
-		\footnotesize{\textit{Notes}: This figure reports the average R\&D expenditure for firms within each \$10k bins around the kink point. I pooled the data from all kink across 2002-2019 period. Section \ref{empirical} describe the sample selection criteria. }
+		\footnotesize{\textit{Notes}: This figure reports the average R\&D expenditure for firms within each \$10k bins around the kink point. I pooled the data from all kink across 2002-2019 period. Section \ref{ch1_empirical} describe the sample selection criteria. }
 	\end{flushleft}	
 \end{figure}
 % bandwidth %
 \begin{figure}
 	\centering
 	\caption{Tax Credits Impact by Bandwidth}
-	\label{bandwidth}
+	\label{ch1_bandwidth}
 	\includegraphics{../../../SRED/output/figures/stats/bandwidth.pdf} 
 	\begin{flushleft}
-		\footnotesize{\textit{Notes}: This figures plots the regression kink estimates corresponding to Equation \ref{equ:static_rkd} using a wider selection of bandwidth around the kink point. The outcome variable is R\&D expenditure. The bandwidth selection is ranging from \$40k to \$100k with \$5k steps. The red dash line shows the baseline estimate based on \$67,600 bandwidth, which suggested by \cite{calonico2014robust}' method.}
+		\footnotesize{\textit{Notes}: This figures plots the regression kink estimates corresponding to Equation \ref{ch1_equ:static_rkd} using a wider selection of bandwidth around the kink point. The outcome variable is R\&D expenditure. The bandwidth selection is ranging from \$40k to \$100k with \$5k steps. The red dash line shows the baseline estimate based on \$67,600 bandwidth, which suggested by \cite{calonico2014robust}' method.}
 	\end{flushleft}	
 \end{figure}
 
 \begin{figure}
 	\centering
 	\caption{Placebo Kink Point}
-	\label{false_kink}
+	\label{ch1_false_kink}
 	\includegraphics{../../../SRED/output/figures/stats/false_kink.pdf} 
 	\begin{flushleft}
-		\footnotesize{\textit{Notes}: This figures plots the regression kink estimates corresponding to Equation \ref{equ:static_rkd} for a wide selection of placebo kink points. The placebo kink point selection is ranging from -\$100k to \$100k with \$10k steps. The true kink point is at 0 after normalization. The red dash line shows the baseline estimate for this kink point. The figure show that the relationship between R\&D expenditure and the EL (and lagged taxable income) quickly disappears as the placebo kink point gets further from 0.}
+		\footnotesize{\textit{Notes}: This figures plots the regression kink estimates corresponding to Equation \ref{ch1_equ:static_rkd} for a wide selection of placebo kink points. The placebo kink point selection is ranging from -\$100k to \$100k with \$10k steps. The true kink point is at 0 after normalization. The red dash line shows the baseline estimate for this kink point. The figure show that the relationship between R\&D expenditure and the EL (and lagged taxable income) quickly disappears as the placebo kink point gets further from 0.}
 		
 	\end{flushleft}	
 \end{figure}
@@ -65,14 +65,14 @@
 \begin{table}[h!]
 	\centering
 	\caption{Descriptive Statistics on Firms}
-	\label{firm_summary_stat}
+	\label{ch1_firm_summary_stat}
 	\begin{threeparttable}
 			\begin{tabular}{lcccc} 
 				\toprule
 				\input{../../../SRED/output/tables/stats/firm_summary_stats}
 			\end{tabular}
 		\begin{flushleft}
-			\footnotesize {\textit{Notes}:This table reports descriptive statistics on the firm sample, measured one year prior to the treatment. Panel A reports firm characteristics such as R\&D expenditure, share of R\&D wages out of total payroll, employment, investment, average wages, leverage ratio, retained earnings scaled by total assets, and firm age. Columns (1) and (3) report these statistics, respectively, for all treated firms and for treated R\&D-intensive firms, based on R\&D expenditure scaled by revenue. See section \ref{results} for more details. Column (2) and (4) report these statistics for their respective control firms. Panel B reports the distribution of firms in the matched sample across 2-digit NAICS sectors. Other sectors include (1) Agriculture, forestry, and fishing, (2) Real estate and rental and leasing, (3) Arts, entertainment and recreation, (4) Accommodation and food services, (5) retail trades, (6) Other services, and (9) Public administration. }
+			\footnotesize {\textit{Notes}:This table reports descriptive statistics on the firm sample, measured one year prior to the treatment. Panel A reports firm characteristics such as R\&D expenditure, share of R\&D wages out of total payroll, employment, investment, average wages, leverage ratio, retained earnings scaled by total assets, and firm age. Columns (1) and (3) report these statistics, respectively, for all treated firms and for treated R\&D-intensive firms, based on R\&D expenditure scaled by revenue. See section \ref{ch1_results} for more details. Column (2) and (4) report these statistics for their respective control firms. Panel B reports the distribution of firms in the matched sample across 2-digit NAICS sectors. Other sectors include (1) Agriculture, forestry, and fishing, (2) Real estate and rental and leasing, (3) Arts, entertainment and recreation, (4) Accommodation and food services, (5) retail trades, (6) Other services, and (9) Public administration. }
 		\end{flushleft}
 	\end{threeparttable}
 \end{table}
@@ -82,14 +82,14 @@
 \begin{table}[h!]
 	\centering
 	\caption{Descriptive Statistics on Workers}
-	\label{worker_summary_stats}
+	\label{ch1_worker_summary_stats}
 	\begin{threeparttable}
 			\begin{tabular}{l*{6}{c}}
 				\toprule
 				\input{../../../SRED/output/tables/stats/worker_summary_stats}
 			\end{tabular}
 		\begin{flushleft}
-			\footnotesize {\textit{Notes}:This table reports descriptive statistics on the worker sample, measured one year prior to the treatment. Panel A reports worker characteristics such as worker earnings, age, gender, and tenure at the firm. Columns (1) and (3) report these statistics, respectively, for workers at all treated firms and for workers at treated R\&D-intensive firms, based on R\&D expenditure scaled by revenue. See section \ref{results} for more details. Column (2) and (4) report these statistics for their respective control workers. Panel B reports the distribution of firms in the matched sample across 2-digit NAICS sectors. Other sectors include (1) Agriculture, forestry, and fishing, (2) Real estate and rental and leasing, (3) Arts, entertainment and recreation, (4) Accommodation and food services, (5) retail trades, (6) Other services, and (9) Public administration. }
+			\footnotesize {\textit{Notes}:This table reports descriptive statistics on the worker sample, measured one year prior to the treatment. Panel A reports worker characteristics such as worker earnings, age, gender, and tenure at the firm. Columns (1) and (3) report these statistics, respectively, for workers at all treated firms and for workers at treated R\&D-intensive firms, based on R\&D expenditure scaled by revenue. See section \ref{ch1_results} for more details. Column (2) and (4) report these statistics for their respective control workers. Panel B reports the distribution of firms in the matched sample across 2-digit NAICS sectors. Other sectors include (1) Agriculture, forestry, and fishing, (2) Real estate and rental and leasing, (3) Arts, entertainment and recreation, (4) Accommodation and food services, (5) retail trades, (6) Other services, and (9) Public administration. }
 		\end{flushleft}
 	\end{threeparttable}
 \end{table}
@@ -99,14 +99,14 @@
 \begin{table}[h!]
 	\centering
 	\caption{Tax Credits Impact on R\&D Expenditure}
-	\label{baseline}
+	\label{ch1_baseline}
 	\begin{threeparttable}
 		\begin{tabular}{l*{8}{c}}
 			\toprule
 			\input{../../../SRED/output/tables/firm/baseline}
 		\end{tabular}
 		\begin{flushleft}
-			\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{equ:static_rkd}. Baseline sample includes R\&D firms with lagged taxable income within \$67,600 of the kink. The running variable is the lagged taxable income. In Columns (1) to (3) controls include (i) lagged dependent variable, and (ii) firm age. In Column (4), controls include (i) lagged dependent variable, (ii) firm age, and (iii) industry fixed effects. In Column (5), controls include (i) lagged dependent variable, (ii) firm age, (iii) industry fixed effects, and (iv) province fixed effects.  Standard errors are clustered by firm.}
+			\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{ch1_equ:static_rkd}. Baseline sample includes R\&D firms with lagged taxable income within \$67,600 of the kink. The running variable is the lagged taxable income. In Columns (1) to (3) controls include (i) lagged dependent variable, and (ii) firm age. In Column (4), controls include (i) lagged dependent variable, (ii) firm age, and (iii) industry fixed effects. In Column (5), controls include (i) lagged dependent variable, (ii) firm age, (iii) industry fixed effects, and (iv) province fixed effects.  Standard errors are clustered by firm.}
 		\end{flushleft}
 	\end{threeparttable}
 \end{table}
@@ -116,14 +116,14 @@
 \begin{sidewaystable}[h!]
 		\centering
 		\caption{R\&D Expenditures and Wages}
-		\label{takeup}
+		\label{ch1_takeup}
 		\begin{threeparttable}
 			\begin{tabular}{l*{8}{c}}
 				\toprule
 				\input{../../../SRED/output/tables/firm/takeup}
 			\end{tabular}
 			\begin{flushleft}
-				\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{equ:static_rkd}, separately by R\&D intensity measure. R\&D-intensive firms include R\&D firms in the top 25 percentiles of distribution, and non-R\&D-intensive firms include R\&D firms in bottom 75th percentile.	Baseline sample includes R\&D firms with lagged taxable income within \$67,600 of the kink. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable, and (ii) firm age. Standard errors are clustered by firm.}
+				\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{ch1_equ:static_rkd}, separately by R\&D intensity measure. R\&D-intensive firms include R\&D firms in the top 25 percentiles of distribution, and non-R\&D-intensive firms include R\&D firms in bottom 75th percentile.	Baseline sample includes R\&D firms with lagged taxable income within \$67,600 of the kink. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable, and (ii) firm age. Standard errors are clustered by firm.}
 			\end{flushleft}
 		\end{threeparttable}
 \end{sidewaystable}
@@ -133,7 +133,7 @@
 \begin{sidewaystable}[h!]
 	\centering
 	\caption{Growth and Profitability}
-	\label{growth}
+	\label{ch1_growth}
 	\begin{threeparttable}
 		\resizebox{0.9\width}{!}{
 			\begin{tabular}{l*{10}{c}}
@@ -142,7 +142,7 @@
 			\end{tabular}
 		}
 		\begin{flushleft}
-			\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{equ:static_rkd}, separately by R\&D intensity measure. R\&D-intensive firms include R\&D firms in the top 25 percentiles of distribution, and non-R\&D-intensive firms include R\&D firms in bottom 75th percentile.	Baseline sample includes R\&D firms with lagged taxable income within \$67,600 of the kink. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable, and (ii) firm age. Standard errors are clustered by firm.}
+			\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{ch1_equ:static_rkd}, separately by R\&D intensity measure. R\&D-intensive firms include R\&D firms in the top 25 percentiles of distribution, and non-R\&D-intensive firms include R\&D firms in bottom 75th percentile.	Baseline sample includes R\&D firms with lagged taxable income within \$67,600 of the kink. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable, and (ii) firm age. Standard errors are clustered by firm.}
 		\end{flushleft}
 	\end{threeparttable}
 \end{sidewaystable}
@@ -151,7 +151,7 @@
 \begin{sidewaystable}[h!]
 		\centering
 		\caption{Worker Composition}
-		\label{composition}
+		\label{ch1_composition}
 		\begin{threeparttable}
 			\resizebox{0.8\width}{!}{
 				\begin{tabular}{l*{10}{c}}
@@ -160,7 +160,7 @@
 				\end{tabular}
 			}
 			\begin{flushleft}
-				\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{equ:static_rkd}, separately by R\&D intensity measure. R\&D-intensive firms include R\&D firms in the top 25 percentiles of distribution, and non-R\&D-intensive firms include R\&D firms in bottom 75th percentile.	Baseline sample includes R\&D firms with lagged taxable income within \$67,600 of the kink. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable, and (ii) firm age. Standard errors are clustered by firm.}
+				\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{ch1_equ:static_rkd}, separately by R\&D intensity measure. R\&D-intensive firms include R\&D firms in the top 25 percentiles of distribution, and non-R\&D-intensive firms include R\&D firms in bottom 75th percentile.	Baseline sample includes R\&D firms with lagged taxable income within \$67,600 of the kink. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable, and (ii) firm age. Standard errors are clustered by firm.}
 			\end{flushleft}
 		\end{threeparttable}
 \end{sidewaystable}
@@ -169,7 +169,7 @@
 \begin{sidewaystable}[h!]
 		\centering
 		\caption{Entry and Separation}
-		\label{flow}
+		\label{ch1_flow}
 		\begin{threeparttable}
 %			\resizebox{0.8\width}{!}{
 				\begin{tabular}{l*{10}{c}}
@@ -178,7 +178,7 @@
 				\end{tabular}
 %			}
 			\begin{flushleft}
-				\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{equ:static_rkd}, separately by R\&D intensity measure. R\&D-intensive firms include R\&D firms in the top 25 percentiles of distribution, and non-R\&D-intensive firms include R\&D firms in bottom 75th percentile.	Baseline sample includes R\&D firms with lagged taxable income within \$67,600 of the kink. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable, and (ii) firm age. Standard errors are clustered by firm.}
+				\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{ch1_equ:static_rkd}, separately by R\&D intensity measure. R\&D-intensive firms include R\&D firms in the top 25 percentiles of distribution, and non-R\&D-intensive firms include R\&D firms in bottom 75th percentile.	Baseline sample includes R\&D firms with lagged taxable income within \$67,600 of the kink. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable, and (ii) firm age. Standard errors are clustered by firm.}
 			\end{flushleft}
 		\end{threeparttable}
 \end{sidewaystable}
@@ -187,14 +187,14 @@
 \begin{table}[h!]
 	\centering
 	\caption{Tax Credits Impact on Earnings}
-	\label{worker_baseline}
+	\label{ch1_worker_baseline}
 	\begin{threeparttable}
 			\begin{tabular}{l*{6}{c}}
 				\toprule
 				\input{../../../SRED/output/tables/worker_sred_scl_revenue_4/worker_baseline}
 			\end{tabular}
 		\begin{flushleft}
-			\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{equ:static_rkd_w}, for worker at R\&D-intensive firms. Baseline sample includes workers with at one year of tenure at the firm. I drop workers with multiple jobs. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable. Standard errors are clustered by worker.}
+			\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{ch1_equ:static_rkd_w}, for worker at R\&D-intensive firms. Baseline sample includes workers with at one year of tenure at the firm. I drop workers with multiple jobs. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable. Standard errors are clustered by worker.}
 		\end{flushleft}
 	\end{threeparttable}
 \end{table}
@@ -203,14 +203,14 @@
 \begin{table}[h!]
 	\centering
 	\caption{Heterogeneity based on AKM Worker Fixed Effects}
-	\label{wpe_4}
+	\label{ch1_wpe_4}
 	\begin{threeparttable}
 			\begin{tabular}{l*{6}{c}}
 				\toprule
 				\input{../../../SRED/output/tables/worker_sred_scl_revenue_4/wpe_4o}
 			\end{tabular}
 		\begin{flushleft}
-			\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{equ:static_rkd_w}, for worker at R\&D-intensive firms. Baseline sample includes workers with at one year of tenure at the firm. I drop workers with multiple jobs. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable. Standard errors are clustered by worker.}
+			\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{ch1_equ:static_rkd_w}, for worker at R\&D-intensive firms. Baseline sample includes workers with at one year of tenure at the firm. I drop workers with multiple jobs. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable. Standard errors are clustered by worker.}
 		\end{flushleft}
 	\end{threeparttable}
 \end{table}
@@ -220,14 +220,14 @@
 \begin{table}[h!]
 	\centering
 	\caption{Heterogeneity based on Within-Firm Earnings Distribution}
-	\label{wage_4}
+	\label{ch1_wage_4}
 	\begin{threeparttable}
 			\begin{tabular}{l*{6}{c}}
 				\toprule
 				\input{../../../SRED/output/tables/worker_sred_scl_revenue_4/wage_4}
 			\end{tabular}
 		\begin{flushleft}
-			\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{equ:static_rkd_w}, for worker at R\&D-intensive firms. Baseline sample includes workers with at one year of tenure at the firm. I drop workers with multiple jobs. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable. Standard errors are clustered by worker.}
+			\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{ch1_equ:static_rkd_w}, for worker at R\&D-intensive firms. Baseline sample includes workers with at one year of tenure at the firm. I drop workers with multiple jobs. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable. Standard errors are clustered by worker.}
 		\end{flushleft}
 	\end{threeparttable}
 \end{table}
@@ -236,14 +236,14 @@
 \begin{table}[h!]
 	\centering
 	\caption{Heterogeneity based on Tenure}
-	\label{tenure_4y}
+	\label{ch1_tenure_4y}
 	\begin{threeparttable}
 			\begin{tabular}{l*{6}{c}}
 				\toprule
 				\input{../../../SRED/output/tables/worker_sred_scl_revenue_4/tenure_4y}
 			\end{tabular}
 		\begin{flushleft}
-			\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{equ:static_rkd_w}, for worker at R\&D-intensive firms. Baseline sample includes workers with at one year of tenure at the firm. I drop workers with multiple jobs. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable. Standard errors are clustered by worker.}
+			\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{ch1_equ:static_rkd_w}, for worker at R\&D-intensive firms. Baseline sample includes workers with at one year of tenure at the firm. I drop workers with multiple jobs. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable. Standard errors are clustered by worker.}
 		\end{flushleft}
 	\end{threeparttable}
 \end{table}
@@ -252,14 +252,14 @@
 \begin{table}[h!]
 	\centering
 	\caption{Heterogeneity based on Worker Age}
-	\label{worker_age}
+	\label{ch1_worker_age}
 	\begin{threeparttable}
 			\begin{tabular}{l*{6}{c}}
 				\toprule
 				\input{../../../SRED/output/tables/worker_sred_scl_revenue_4/worker_age}
 			\end{tabular}
 		\begin{flushleft}
-			\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{equ:static_rkd_w}, for worker at R\&D-intensive firms. Baseline sample includes workers with at one year of tenure at the firm. I drop workers with multiple jobs. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable. Standard errors are clustered by worker.}
+			\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{ch1_equ:static_rkd_w}, for worker at R\&D-intensive firms. Baseline sample includes workers with at one year of tenure at the firm. I drop workers with multiple jobs. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable. Standard errors are clustered by worker.}
 		\end{flushleft}
 	\end{threeparttable}
 \end{table}
@@ -268,7 +268,7 @@
 \begin{table}[h!]
 	\centering
 	\caption{Tax Credits Impact on R\&D Expenditure}
-	\label{robustness}
+	\label{ch1_robustness}
 	\begin{threeparttable}
 %		\resizebox{0.85\width}{!}{
 			\begin{tabular}{l*{8}{c}}
@@ -277,7 +277,7 @@
 			\end{tabular}
 %		}
 		\begin{flushleft}
-			\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{equ:static_rkd}. Baseline sample includes R\&D firms with lagged taxable income within \$67,600 of the kink. The running variable is the lagged taxable income. In Columns (1) to (3) controls include (i) lagged dependent variable, and (ii) firm age. In Column (4), controls include (i) lagged dependent variable, (ii) firm age, and (iii) industry fixed effects. In Column (5), controls include (i) lagged dependent variable, (ii) firm age, (iii) industry fixed effects, and (iv) province fixed effects.  Standard errors are clustered by firm.}
+			\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{ch1_equ:static_rkd}. Baseline sample includes R\&D firms with lagged taxable income within \$67,600 of the kink. The running variable is the lagged taxable income. In Columns (1) to (3) controls include (i) lagged dependent variable, and (ii) firm age. In Column (4), controls include (i) lagged dependent variable, (ii) firm age, and (iii) industry fixed effects. In Column (5), controls include (i) lagged dependent variable, (ii) firm age, (iii) industry fixed effects, and (iv) province fixed effects.  Standard errors are clustered by firm.}
 		\end{flushleft}
 	\end{threeparttable}
 \end{table}
