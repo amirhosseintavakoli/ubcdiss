@@ -225,11 +225,11 @@ Finally, we use two-way clustering at the industry-by-country level. Figure \ref
 \subsection{Perfectly Matched Sample}
 We repeat the main analysis using the same specification as in equation (\ref{eq1}) using the perfectly matched sample. Figure \ref{fig:ch3_investment_perfectmatch} shows the results with the perfectly matched sample, which are qualitatively similar to the ones where we include the fuzzy matched sample. Note that within the matched sample we use for our main analysis, 81\% of them are the perfectly matched sample and 19\% of them are the fuzzy-matched sample.   
 
-\subsection{Imputation Estimator of \citet{borusyak21}}
+\subsection{Imputation Estimator of \citet{borusyak2024revisiting}}
 
-A recent literature \citep{goodman2018difference,sun2020estimating,de2020two,borusyak21} finds that in two-way fixed effects designs with unit and time fixed effects, the difference-in-differences estimator (or dynamic difference-in-differences estimator) may not retrieve a weighted average treatment effect. The key issue in these designs is that the standard implementation by OLS uses variation in which already treated units are used as a comparison group for not-yet treated groups, a comparison \citet{borusyak21} calls a ``forbidden comparison''. This can lead to important biases when treatment effects are not constant across groups or over time. This issue motivates our primary strategy that utilized a match difference-in-differences strategy separately for each M\&A cohort. 
+A recent literature \citep{goodman2018difference,sun2020estimating,de2020two,borusyak2024revisiting} finds that in two-way fixed effects designs with unit and time fixed effects, the difference-in-differences estimator (or dynamic difference-in-differences estimator) may not retrieve a weighted average treatment effect. The key issue in these designs is that the standard implementation by OLS uses variation in which already treated units are used as a comparison group for not-yet treated groups, a comparison \citet{borusyak2024revisiting} calls a ``forbidden comparison''. This can lead to important biases when treatment effects are not constant across groups or over time. This issue motivates our primary strategy that utilized a match difference-in-differences strategy separately for each M\&A cohort. 
 
-Another approach is to use the the estimator of \citet{borusyak21}. To illustrate the approach, consider a simplified Equation \eqref{eq1}:
+Another approach is to use the the estimator of \citet{borusyak2024revisiting}. To illustrate the approach, consider a simplified Equation \eqref{eq1}:
 \begin{equation}
 	y_{it} = \beta \cdot MA_{it} + \alpha_i + \alpha_t + \epsilon_{it} 
 \end{equation}  
@@ -300,12 +300,12 @@ We repeat the main analysis using the same specification as in equation (\ref{eq
 % Figure C.5 %
 \begin{figure}
 	\centering
-	\caption{Effects of M\&As on Investment following \cite{borusyak21}}	
+	\caption{Effects of M\&As on Investment following \cite{borusyak2024revisiting}}	
 	\label{fig:ch3_investment_imputer}
 	\subfloat[Profit Margins]{\includegraphics[width=75mm]{../../../RA_MarketPower/draft/outputs/figures_v3/Pooled/y_prma/did_impute_prma_tar_acq_fe}}
 	\subfloat[Markups]{\includegraphics[width=75mm]{../../../RA_MarketPower/draft/outputs/figures_v3/Pooled/y_markup/did_impute_markup_tar_acq_fe}}
 	\begin{flushleft}
-		\footnotesize{\textit{Notes}: These figures show the event-study coefficient estimates for firms’ profit margins and markups. The numbers inside the brackets on the bottom left indicate the unique number of firms. The dashed lines indicate 95\% confidence intervals for these estimates. The solid vertical line indicates the event year. The orange dots correspond to the event study estimates for the acquiring firms and the navy blue dots indicate the estimates for the target firms. The analysis uses a matched sample across 10 European countries from 2007 to 2018. Unlike the main estimates that estimate the coefficients by traditional OLS, these results estimate the coefficients by applying the estimator detailed in \citet{borusyak21}.}
+		\footnotesize{\textit{Notes}: These figures show the event-study coefficient estimates for firms’ profit margins and markups. The numbers inside the brackets on the bottom left indicate the unique number of firms. The dashed lines indicate 95\% confidence intervals for these estimates. The solid vertical line indicates the event year. The orange dots correspond to the event study estimates for the acquiring firms and the navy blue dots indicate the estimates for the target firms. The analysis uses a matched sample across 10 European countries from 2007 to 2018. Unlike the main estimates that estimate the coefficients by traditional OLS, these results estimate the coefficients by applying the estimator detailed in \citet{borusyak2024revisiting}.}
 	\end{flushleft}
 \end{figure}
 \clearpage
