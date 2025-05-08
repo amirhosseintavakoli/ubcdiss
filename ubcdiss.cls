@@ -245,7 +245,7 @@
     \begin{titlepage}
     \null\vfil\par
     \begin{center}\setlength{\baselineskip}{20pt}
-        {\Large \textbf{\@title}}\\[1em]
+        {\LARGE \textbf{\@title}}\\[1em]
 	\ifx\@subtitle\empty%
 	    \relax
 	\else%
@@ -257,7 +257,7 @@
 	{\large \@author}\\[1em]
 	\ifx\@previousdegrees\empty\relax\else\@previousdegrees\vspace{2em}\fi
 
-	{\Large \textsc{a thesis submitted in partial fulfillment}}\\
+	{\Large \textsc{a disseration submitted in partial fulfillment}}\\
 	{\Large \textsc{of the requirements for the degree of}}\\[1em]
 
 	{\large \textbf{\@degreetitle}}\\[1em]
@@ -292,8 +292,8 @@
     \begin{singlespace}
     \noindent The following individuals certify that they have read,
     and recommend to the Faculty of Graduate and Postdoctoral Studies
-    for acceptance, the thesis entitled:\\[1em]
-        {\large \textbf{\@title}}\\[1em]
+    for acceptance, the dissertation entitled:\\[1em]
+        {\textbf{\@title}}\\[1em]
     submitted by 
 	\textbf{\@author}
     in partial fulfillment of the requirements for the degree of
@@ -305,8 +305,8 @@
     \ex@miners%
     \ifx\@supervisory\empty\relax\else%
         \par\bigskip%
-        \noindent\textbf{Additional Supervisory Committee Members:}%
-        \@supervisory\fi%
+%        \noindent\textbf{Additional Supervisory Committee Members:}%
+%        \@supervisory\fi%
     \end{singlespace}
     \cleardoublepage
 }

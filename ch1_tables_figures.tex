@@ -33,6 +33,18 @@
 		\footnotesize{\textit{Notes}: This figure reports the average R\&D expenditure for firms within each \$10k bins around the kink point. I pooled the data from all kink across 2002-2019 period. Section \ref{ch1_empirical} describe the sample selection criteria. }
 	\end{flushleft}	
 \end{figure}
+
+\begin{figure}
+	\centering
+	\caption{Rent-Sharing by Wage Decile}
+	\label{ch1_fig:rentsharing}
+	\subfloat[Pass-Through Estimate]{\includegraphics[width=75mm]{../../../SRED/output/figures/rent_sharing_sred_scl.pdf}}
+	\subfloat[Rent Capture]{\includegraphics[width=75mm]{../../../SRED/output/figures/rent_capture.pdf}}
+	\begin{flushleft}
+		\footnotesize{\textit{Notes: !!!}}
+	\end{flushleft}
+\end{figure}
+
 % bandwidth %
 \begin{figure}
 	\centering
@@ -72,7 +84,7 @@
 				\input{../../../SRED/output/tables/stats/firm_summary_stats}
 			\end{tabular}
 		\begin{flushleft}
-			\footnotesize {\textit{Notes}:This table reports descriptive statistics on the firm sample, measured one year prior to the treatment. Panel A reports firm characteristics such as R\&D expenditure, share of R\&D wages out of total payroll, employment, investment, average wages, leverage ratio, retained earnings scaled by total assets, and firm age. Columns (1) and (3) report these statistics, respectively, for all treated firms and for treated R\&D-intensive firms, based on R\&D expenditure scaled by revenue. See section \ref{ch1_results} for more details. Column (2) and (4) report these statistics for their respective control firms. Panel B reports the distribution of firms in the matched sample across 2-digit NAICS sectors. Other sectors include (1) Agriculture, forestry, and fishing, (2) Real estate and rental and leasing, (3) Arts, entertainment and recreation, (4) Accommodation and food services, (5) retail trades, (6) Other services, and (9) Public administration. }
+			\footnotesize {\textit{Notes}:This table reports descriptive statistics on the firm sample, measured one year prior to the treatment. Panel A reports firm characteristics such as R\&D expenditure, share of R\&D wages out of total payroll, employment, investment, average wages, leverage ratio, retained earnings scaled by total assets, and firm age. Columns (1) and (3) report these statistics, respectively, for all treated firms and for treated R\&D-intensive firms, based on R\&D expenditure scaled by revenue. See section \ref{ch1_results} for more details. Column (2) and (4) report these statistics for their respective control firms. Panel B reports the distribution of firms in the matched sample across 2-digit NAICS sectors. Other sectors include (1) Agriculture, forestry, and fishing, (2) Real estate and rental and leasing, (3) Arts, entertainment and recreation, (4) Accommodation and food services, (5) retail trades, (6) Other services, and (9) Public administration. !!! update the footnote }
 		\end{flushleft}
 	\end{threeparttable}
 \end{table}
@@ -199,16 +211,50 @@
 	\end{threeparttable}
 \end{table}
 \clearpage
+
+\begin{table}
+	\centering
+	\caption{Rent-Sharing Estimates}
+	\label{ch1_tab:rentsharing}
+	\begin{threeparttable}
+		\begin{tabular}{l*{8}{c}}
+			\toprule
+			& (1) & (2) & (3) & (4) \\
+			\multicolumn{1}{l}{Dependent Variable:} & \multicolumn{4}{c}{log(Average Wages)} \\
+			\cmidrule{2-5}
+			\multicolumn{1}{l}{Method:} & \multicolumn{4}{c}{IV: Eligible $\times$ Z} \\
+			\midrule
+			log of \\
+			R\&D Exp. & 0.094* &  &  &  \\
+			& (0.055) &  &  &  \\
+			Surplus per Worker &  & 0.824** &  &  \\
+			&  & (0.341) &  &  \\
+			Value Added per Worker &  &  & 2.192 &  \\
+			&  &  & (2.105) &  \\
+			Profit per Worker &  &  &  & 0.676** \\
+			&  &  &  & (0.310) \\
+			Mean at t=-1 & 12.76 & 11.19 & 11.35 & 11.18 \\
+			Centered R squared & 0.998 & 0.999 & 0.993 & 0.999 \\
+			Observations & 1,240 & 1,240 & 1,240 & 1,240 \\
+			F-Stats & 2.55 & 3.23 & 2.61 & 2.78 \\
+			\bottomrule
+		\end{tabular}
+		\begin{flushleft}
+			\footnotesize {\textit{Notes}: !!!}
+		\end{flushleft}
+	\end{threeparttable}
+\end{table}
+
 % wpe_4 %
 \begin{table}[h!]
 	\centering
 	\caption{Heterogeneity based on AKM Worker Fixed Effects}
 	\label{ch1_wpe_4}
 	\begin{threeparttable}
-			\begin{tabular}{l*{6}{c}}
-				\toprule
-				\input{../../../SRED/output/tables/worker_sred_scl_revenue_4/wpe_4o}
-			\end{tabular}
+		\begin{tabular}{l*{6}{c}}
+			\toprule
+			\input{../../../SRED/output/tables/worker_sred_scl_revenue_4/wpe_4o}
+		\end{tabular}
 		\begin{flushleft}
 			\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{ch1_equ:static_rkd_w}, for worker at R\&D-intensive firms. Baseline sample includes workers with at one year of tenure at the firm. I drop workers with multiple jobs. The running variable is the lagged taxable income. Controls include (i) lagged dependent variable. Standard errors are clustered by worker.}
 		\end{flushleft}
@@ -264,20 +310,3 @@
 	\end{threeparttable}
 \end{table}
 \clearpage
-%robustness%
-\begin{table}[h!]
-	\centering
-	\caption{Tax Credits Impact on R\&D Expenditure}
-	\label{ch1_robustness}
-	\begin{threeparttable}
-%		\resizebox{0.85\width}{!}{
-			\begin{tabular}{l*{8}{c}}
-				\toprule
-				\input{../../../SRED/output/tables/firm/robustness}
-			\end{tabular}
-%		}
-		\begin{flushleft}
-			\footnotesize {\textit{Notes}: This table reports the regression kink estimates of the average treatment effect $\hat{\theta} = \frac{\hat{\gamma_1}}{10}$ where $\hat{\gamma_1}$ is the estimated change in slope in the relationship between the outcome variables and the running variable at the kink point from Equation \ref{ch1_equ:static_rkd}. Baseline sample includes R\&D firms with lagged taxable income within \$67,600 of the kink. The running variable is the lagged taxable income. In Columns (1) to (3) controls include (i) lagged dependent variable, and (ii) firm age. In Column (4), controls include (i) lagged dependent variable, (ii) firm age, and (iii) industry fixed effects. In Column (5), controls include (i) lagged dependent variable, (ii) firm age, (iii) industry fixed effects, and (iv) province fixed effects.  Standard errors are clustered by firm.}
-		\end{flushleft}
-	\end{threeparttable}
-\end{table}
