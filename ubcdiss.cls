@@ -257,7 +257,7 @@
 	{\large \@author}\\[1em]
 	\ifx\@previousdegrees\empty\relax\else\@previousdegrees\vspace{2em}\fi
 
-	{\Large \textsc{a disseration submitted in partial fulfillment}}\\
+	{\Large \textsc{a dissertation submitted in partial fulfillment}}\\
 	{\Large \textsc{of the requirements for the degree of}}\\[1em]
 
 	{\large \textbf{\@degreetitle}}\\[1em]
